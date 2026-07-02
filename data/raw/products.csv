@@ -1,0 +1,1001 @@
+product_id,product_name,category,subcategory,brand,price,cost,launch_date
+PROD_000000,Programmable scalable analyzer,Electronics,Electronics_Sub_2,Ross and Sons,953.21,69.94,2025-11-27
+PROD_000001,Mandatory 24hour open system,Books,Books_Sub_4,Dickson-Robinson,922.28,353.49,2026-04-13
+PROD_000002,Stand-alone high-level initiative,Home & Garden,Home & Garden_Sub_5,Cox and Sons,866.88,293.35,2025-08-27
+PROD_000003,Assimilated 3rdgeneration algorithm,Clothing,Clothing_Sub_2,Vega Inc,841.9,367.68,2026-06-16
+PROD_000004,Visionary coherent standardization,Beauty,Beauty_Sub_2,"Castillo, Johnson and Grant",683.54,352.63,2026-06-20
+PROD_000005,Future-proofed solution-oriented collaboration,Electronics,Electronics_Sub_1,Valdez LLC,244.88,140.76,2026-04-13
+PROD_000006,Sharable zero-defect task-force,Beauty,Beauty_Sub_2,Harmon-Barnes,553.29,81.77,2026-03-06
+PROD_000007,Customer-focused mission-critical knowledgebase,Clothing,Clothing_Sub_5,James-Young,83.45,316.0,2026-06-17
+PROD_000008,Operative composite customer loyalty,Books,Books_Sub_5,Jackson-Brown,416.45,482.7,2026-01-30
+PROD_000009,Future-proofed multi-tasking attitude,Sports,Sports_Sub_4,"Morgan, Campbell and Phillips",949.43,15.73,2026-06-17
+PROD_000010,De-engineered didactic system engine,Sports,Sports_Sub_5,Vaughn Group,831.17,257.1,2025-07-29
+PROD_000011,Stand-alone heuristic contingency,Beauty,Beauty_Sub_3,"Holloway, Simpson and Hicks",774.82,17.77,2025-10-02
+PROD_000012,Realigned holistic monitoring,Sports,Sports_Sub_2,Obrien-Moran,555.37,165.72,2026-06-11
+PROD_000013,Fundamental reciprocal project,Electronics,Electronics_Sub_2,Barnett-Johnson,11.65,260.25,2025-10-14
+PROD_000014,Enterprise-wide motivating capacity,Beauty,Beauty_Sub_5,Morris Ltd,519.62,467.63,2025-08-08
+PROD_000015,Upgradable optimal strategy,Beauty,Beauty_Sub_5,Warner-Scott,721.16,431.8,2026-04-06
+PROD_000016,Organic responsive open system,Beauty,Beauty_Sub_2,Hernandez-Williams,715.33,175.41,2026-02-23
+PROD_000017,Virtual neutral approach,Books,Books_Sub_3,Gonzalez LLC,701.42,460.2,2026-02-01
+PROD_000018,Focused responsive data-warehouse,Beauty,Beauty_Sub_2,Gordon-Bell,784.19,209.17,2025-10-26
+PROD_000019,Business-focused heuristic monitoring,Clothing,Clothing_Sub_5,Wheeler-Kelley,891.36,492.62,2025-08-16
+PROD_000020,Profound multimedia success,Books,Books_Sub_3,"Obrien, Padilla and Coleman",221.94,265.32,2026-05-29
+PROD_000021,Operative even-keeled toolset,Electronics,Electronics_Sub_4,"Nguyen, Salinas and Cochran",194.24,466.04,2026-04-25
+PROD_000022,Automated attitude-oriented standardization,Sports,Sports_Sub_2,Brown-Macdonald,934.55,476.02,2025-09-28
+PROD_000023,Total uniform middleware,Books,Books_Sub_3,Hunt-Horton,934.77,221.45,2026-05-25
+PROD_000024,Public-key upward-trending focus group,Home & Garden,Home & Garden_Sub_2,"Johnson, Lin and Smith",759.43,232.54,2025-10-12
+PROD_000025,Stand-alone disintermediate conglomeration,Books,Books_Sub_3,Leon PLC,798.35,449.98,2026-03-11
+PROD_000026,Realigned local moderator,Sports,Sports_Sub_2,"Jimenez, Oconnell and White",386.34,226.54,2025-12-11
+PROD_000027,Centralized static database,Sports,Sports_Sub_4,Bell Ltd,722.0,440.62,2025-11-29
+PROD_000028,Proactive dynamic interface,Sports,Sports_Sub_3,"Bruce, Daniels and Floyd",982.55,474.47,2025-09-22
+PROD_000029,Business-focused coherent ability,Beauty,Beauty_Sub_4,Mclaughlin-Mcmahon,556.23,499.07,2025-07-17
+PROD_000030,Mandatory homogeneous core,Books,Books_Sub_3,Lopez-Perez,500.42,167.18,2025-10-13
+PROD_000031,Proactive static protocol,Sports,Sports_Sub_3,"Gutierrez, Boyer and Sanchez",156.03,181.57,2026-03-09
+PROD_000032,Visionary intangible hierarchy,Clothing,Clothing_Sub_3,Reynolds Inc,449.75,262.75,2026-03-12
+PROD_000033,Cross-group bandwidth-monitored initiative,Sports,Sports_Sub_5,Tran Ltd,27.42,369.11,2025-08-30
+PROD_000034,De-engineered context-sensitive hierarchy,Books,Books_Sub_1,"Mckee, Thompson and Cruz",925.5,417.47,2025-08-05
+PROD_000035,Multi-channeled background forecast,Clothing,Clothing_Sub_2,Johnson-Wood,206.28,430.32,2026-05-24
+PROD_000036,Virtual composite info-mediaries,Home & Garden,Home & Garden_Sub_1,"Smith, Garcia and Brown",360.62,50.97,2025-10-29
+PROD_000037,Phased transitional time-frame,Sports,Sports_Sub_2,Beltran PLC,229.27,141.8,2026-02-22
+PROD_000038,Synergized motivating collaboration,Beauty,Beauty_Sub_2,"Collins, Morales and Meyer",835.67,23.28,2025-12-11
+PROD_000039,Enterprise-wide mobile knowledge user,Home & Garden,Home & Garden_Sub_1,Clark-Snow,129.17,193.49,2025-07-22
+PROD_000040,Extended incremental middleware,Books,Books_Sub_1,"Downs, Miller and Nash",90.9,159.04,2026-03-21
+PROD_000041,User-friendly directional Graphical User Interface,Books,Books_Sub_1,Mitchell Group,343.14,299.63,2026-02-08
+PROD_000042,Multi-layered asymmetric strategy,Electronics,Electronics_Sub_1,Clark LLC,978.23,407.67,2026-04-02
+PROD_000043,Object-based interactive core,Sports,Sports_Sub_4,Johnson PLC,59.07,236.72,2026-03-17
+PROD_000044,Customizable next generation hub,Home & Garden,Home & Garden_Sub_2,"Ayers, Stevens and Scott",184.53,189.1,2026-01-19
+PROD_000045,Multi-layered content-based firmware,Books,Books_Sub_3,"Mccormick, Baker and Davis",976.03,145.37,2025-10-26
+PROD_000046,Ergonomic zero-defect software,Books,Books_Sub_5,"Webb, Mack and Olsen",33.4,173.5,2025-08-06
+PROD_000047,Enterprise-wide clear-thinking customer loyalty,Home & Garden,Home & Garden_Sub_1,"Gates, Gilbert and Miller",787.47,25.07,2025-09-22
+PROD_000048,Optimized impactful extranet,Books,Books_Sub_4,"Travis, Lopez and White",72.71,84.56,2026-05-18
+PROD_000049,Reactive bottom-line matrix,Sports,Sports_Sub_5,Washington-Hickman,85.4,273.27,2025-09-24
+PROD_000050,Quality-focused grid-enabled support,Clothing,Clothing_Sub_3,"Garcia, Smith and Duncan",166.54,385.44,2026-04-14
+PROD_000051,Reactive multi-tasking concept,Sports,Sports_Sub_5,Bryant-Martinez,486.18,144.38,2026-02-11
+PROD_000052,Innovative secondary pricing structure,Electronics,Electronics_Sub_1,Sawyer-Perry,889.55,302.69,2026-03-09
+PROD_000053,Monitored system-worthy product,Home & Garden,Home & Garden_Sub_5,Gonzales Ltd,627.23,230.88,2025-12-07
+PROD_000054,Mandatory cohesive data-warehouse,Home & Garden,Home & Garden_Sub_3,Dickerson-Thompson,896.25,441.29,2026-02-16
+PROD_000055,Inverse exuding hierarchy,Electronics,Electronics_Sub_4,Short Group,560.73,468.81,2026-03-26
+PROD_000056,Synergistic next generation synergy,Home & Garden,Home & Garden_Sub_2,"Heath, Howard and Acosta",819.8,490.53,2025-07-18
+PROD_000057,Diverse logistical task-force,Sports,Sports_Sub_4,Pittman-Hernandez,193.68,62.66,2026-01-21
+PROD_000058,Inverse client-server pricing structure,Books,Books_Sub_1,Johnson-Walker,72.95,271.16,2025-08-16
+PROD_000059,Exclusive disintermediate forecast,Home & Garden,Home & Garden_Sub_1,"Mullins, Barr and Ball",395.24,474.0,2026-05-07
+PROD_000060,De-engineered multi-state productivity,Home & Garden,Home & Garden_Sub_2,Howard-Villa,681.7,104.31,2025-10-08
+PROD_000061,Centralized incremental artificial intelligence,Books,Books_Sub_2,Beck Inc,591.17,150.34,2025-11-18
+PROD_000062,Decentralized motivating encoding,Electronics,Electronics_Sub_1,"Rivera, Duncan and Mendez",593.08,150.69,2025-10-15
+PROD_000063,Progressive contextually-based attitude,Home & Garden,Home & Garden_Sub_5,Salas-Walter,505.99,141.76,2025-07-27
+PROD_000064,Monitored even-keeled capability,Beauty,Beauty_Sub_1,Miller-Garrison,97.73,48.66,2025-11-14
+PROD_000065,Centralized intangible encryption,Home & Garden,Home & Garden_Sub_3,Hunt Inc,426.4,449.78,2025-12-03
+PROD_000066,Business-focused background middleware,Beauty,Beauty_Sub_2,"Smith, Smith and Rivas",586.71,47.73,2025-09-19
+PROD_000067,Streamlined motivating definition,Electronics,Electronics_Sub_5,Sutton-Smith,834.8,258.62,2025-10-25
+PROD_000068,Progressive multimedia database,Clothing,Clothing_Sub_3,"Wright, Thomas and Crawford",289.49,42.77,2025-10-16
+PROD_000069,Open-architected scalable paradigm,Clothing,Clothing_Sub_5,Elliott and Sons,845.57,195.64,2025-12-12
+PROD_000070,Future-proofed optimal circuit,Beauty,Beauty_Sub_4,"Freeman, Werner and Humphrey",995.24,424.74,2026-01-10
+PROD_000071,Decentralized responsive open system,Home & Garden,Home & Garden_Sub_4,Arellano Group,251.77,466.43,2025-09-17
+PROD_000072,Front-line encompassing function,Electronics,Electronics_Sub_2,"David, Abbott and Miller",436.81,55.48,2025-08-14
+PROD_000073,Total optimizing neural-net,Beauty,Beauty_Sub_4,"Anthony, Woodard and Gordon",65.18,382.02,2025-11-21
+PROD_000074,Cross-group multi-state encoding,Beauty,Beauty_Sub_4,Small LLC,530.27,128.27,2025-12-11
+PROD_000075,Switchable stable hierarchy,Home & Garden,Home & Garden_Sub_3,Hunt Inc,118.6,51.04,2025-11-22
+PROD_000076,Triple-buffered optimal portal,Sports,Sports_Sub_3,"Harrison, Hunt and Harris",874.7,23.49,2026-04-19
+PROD_000077,Horizontal mobile neural-net,Beauty,Beauty_Sub_5,"Griffin, Schmidt and Peterson",597.18,171.6,2026-05-10
+PROD_000078,Integrated exuding projection,Electronics,Electronics_Sub_4,"Vazquez, Lowery and Garcia",790.23,200.3,2025-11-26
+PROD_000079,Monitored disintermediate challenge,Home & Garden,Home & Garden_Sub_5,"Townsend, Craig and Mccoy",741.76,314.69,2026-04-14
+PROD_000080,Automated user-facing installation,Home & Garden,Home & Garden_Sub_2,"Taylor, Hall and Collier",281.26,111.51,2026-04-21
+PROD_000081,Right-sized exuding moderator,Beauty,Beauty_Sub_4,Jordan Ltd,321.96,57.2,2025-12-26
+PROD_000082,Devolved actuating model,Books,Books_Sub_3,Martin LLC,138.67,208.08,2025-12-14
+PROD_000083,Networked holistic function,Home & Garden,Home & Garden_Sub_2,Scott Group,331.4,323.88,2026-04-27
+PROD_000084,Customer-focused explicit groupware,Home & Garden,Home & Garden_Sub_5,Martin PLC,254.83,245.93,2026-02-17
+PROD_000085,Universal context-sensitive open architecture,Books,Books_Sub_2,"Roberts, Johnson and Vasquez",577.59,21.8,2026-03-21
+PROD_000086,Operative static interface,Clothing,Clothing_Sub_4,Rivera LLC,834.74,347.48,2025-11-03
+PROD_000087,Stand-alone heuristic monitoring,Clothing,Clothing_Sub_5,Wagner Ltd,188.56,133.52,2026-05-13
+PROD_000088,Polarized hybrid process improvement,Home & Garden,Home & Garden_Sub_4,Gibson-Davenport,207.41,274.03,2025-07-12
+PROD_000089,Reactive dedicated hardware,Home & Garden,Home & Garden_Sub_3,Anderson and Sons,93.35,97.1,2026-01-21
+PROD_000090,Team-oriented responsive open architecture,Home & Garden,Home & Garden_Sub_5,Williams and Sons,44.36,185.76,2025-09-04
+PROD_000091,Public-key system-worthy infrastructure,Beauty,Beauty_Sub_1,"Maldonado, Jackson and Pennington",115.77,193.73,2025-09-11
+PROD_000092,Future-proofed responsive project,Electronics,Electronics_Sub_3,Shaw Ltd,839.18,423.33,2026-05-09
+PROD_000093,Monitored human-resource function,Clothing,Clothing_Sub_2,Flores-Cook,13.4,94.1,2025-12-03
+PROD_000094,Seamless user-facing core,Sports,Sports_Sub_1,Harrington-Lopez,242.78,347.11,2025-10-30
+PROD_000095,Centralized 3rdgeneration hierarchy,Clothing,Clothing_Sub_4,"Guzman, Rodriguez and Nichols",309.15,67.9,2025-12-27
+PROD_000096,Programmable upward-trending alliance,Sports,Sports_Sub_5,Vazquez-Butler,364.33,103.97,2025-09-05
+PROD_000097,Pre-emptive mobile policy,Sports,Sports_Sub_4,"Hansen, Moore and Riggs",723.78,126.44,2026-02-06
+PROD_000098,Re-contextualized 4thgeneration adapter,Home & Garden,Home & Garden_Sub_3,Allen-Newman,902.6,391.04,2026-02-27
+PROD_000099,Balanced logistical budgetary management,Home & Garden,Home & Garden_Sub_2,"Mcguire, Guerrero and Levy",974.41,14.16,2026-01-29
+PROD_000100,Multi-channeled reciprocal process improvement,Sports,Sports_Sub_4,"Love, Smith and Ruiz",825.17,90.67,2026-01-14
+PROD_000101,Focused heuristic Internet solution,Beauty,Beauty_Sub_5,White-Booker,646.33,383.7,2026-02-08
+PROD_000102,Realigned impactful utilization,Books,Books_Sub_4,Jordan LLC,423.6,374.77,2025-12-06
+PROD_000103,User-centric cohesive parallelism,Sports,Sports_Sub_2,"Mccormick, Hart and Johnson",842.95,112.5,2025-10-16
+PROD_000104,Automated 4thgeneration implementation,Electronics,Electronics_Sub_1,Sutton-Bishop,235.94,481.83,2025-08-25
+PROD_000105,Cross-group demand-driven support,Clothing,Clothing_Sub_2,"Harper, Hall and Ward",542.84,151.56,2026-01-12
+PROD_000106,Multi-channeled logistical methodology,Sports,Sports_Sub_1,Dyer-Vasquez,364.3,118.27,2026-01-24
+PROD_000107,Monitored disintermediate alliance,Clothing,Clothing_Sub_5,Smith-Wu,252.95,490.03,2025-12-07
+PROD_000108,Right-sized responsive hub,Books,Books_Sub_1,Arnold and Sons,214.28,206.11,2025-09-15
+PROD_000109,Realigned contextually-based encryption,Electronics,Electronics_Sub_2,Chen-Martin,28.7,459.24,2025-07-31
+PROD_000110,Object-based tangible initiative,Electronics,Electronics_Sub_5,Nelson-Cox,708.09,51.46,2025-07-06
+PROD_000111,Enterprise-wide composite core,Electronics,Electronics_Sub_2,Grant LLC,752.87,397.64,2025-08-16
+PROD_000112,Networked zero-defect installation,Books,Books_Sub_1,Potter Group,850.56,66.92,2026-05-13
+PROD_000113,User-centric client-driven help-desk,Electronics,Electronics_Sub_4,"Chaney, Stewart and Hardy",845.5,259.64,2025-12-07
+PROD_000114,Open-source system-worthy hierarchy,Books,Books_Sub_3,"Turner, Green and Ward",34.3,209.75,2025-07-02
+PROD_000115,Mandatory mission-critical capacity,Sports,Sports_Sub_1,Brown and Sons,726.67,150.87,2025-09-18
+PROD_000116,Ameliorated 24/7 function,Beauty,Beauty_Sub_5,Ayala-Bennett,744.21,110.67,2025-11-19
+PROD_000117,Reverse-engineered context-sensitive model,Beauty,Beauty_Sub_3,Hamilton-Sanchez,839.57,313.91,2025-11-23
+PROD_000118,Triple-buffered optimal website,Electronics,Electronics_Sub_5,Green-Singh,154.81,444.17,2026-03-18
+PROD_000119,Reduced multi-tasking artificial intelligence,Clothing,Clothing_Sub_5,Morris-Woods,447.18,434.37,2025-10-12
+PROD_000120,Expanded didactic standardization,Electronics,Electronics_Sub_5,Green-Flores,917.8,57.61,2025-09-02
+PROD_000121,Persistent transitional conglomeration,Electronics,Electronics_Sub_3,Ray and Sons,651.83,172.13,2025-11-18
+PROD_000122,Fully-configurable coherent superstructure,Beauty,Beauty_Sub_3,Fields-Hicks,770.27,287.69,2025-08-22
+PROD_000123,Business-focused motivating process improvement,Clothing,Clothing_Sub_2,Browning Ltd,956.65,16.85,2025-08-16
+PROD_000124,Innovative system-worthy knowledge user,Books,Books_Sub_2,Hernandez Inc,964.92,139.08,2025-07-20
+PROD_000125,Cloned regional encryption,Sports,Sports_Sub_3,Fry-Peterson,531.38,215.9,2025-10-10
+PROD_000126,Ergonomic asynchronous system engine,Home & Garden,Home & Garden_Sub_3,Jones Group,152.1,398.27,2026-06-04
+PROD_000127,Versatile discrete definition,Clothing,Clothing_Sub_2,"Wade, Adams and Molina",831.23,205.54,2025-11-15
+PROD_000128,Synergized didactic implementation,Beauty,Beauty_Sub_1,Clements and Sons,987.11,384.95,2025-07-06
+PROD_000129,Profit-focused reciprocal hierarchy,Beauty,Beauty_Sub_4,Lyons Ltd,686.59,385.55,2026-03-03
+PROD_000130,Digitized 24hour flexibility,Electronics,Electronics_Sub_2,Jones-Woods,58.08,300.92,2025-09-30
+PROD_000131,Enterprise-wide disintermediate capability,Beauty,Beauty_Sub_1,"Elliott, Chen and Rodriguez",880.07,289.21,2025-08-24
+PROD_000132,Programmable disintermediate alliance,Books,Books_Sub_5,Ortega PLC,54.54,126.76,2026-02-22
+PROD_000133,Realigned dynamic Graphic Interface,Sports,Sports_Sub_2,"Romero, Stewart and Blevins",546.18,290.19,2026-02-09
+PROD_000134,Monitored clear-thinking paradigm,Electronics,Electronics_Sub_5,Contreras PLC,562.7,181.62,2026-01-13
+PROD_000135,Centralized 24hour project,Books,Books_Sub_5,"Anderson, Hill and Torres",567.53,57.97,2025-11-20
+PROD_000136,Secured holistic firmware,Electronics,Electronics_Sub_5,"Ortiz, Molina and Cooper",432.67,131.58,2026-01-28
+PROD_000137,Multi-lateral intermediate throughput,Home & Garden,Home & Garden_Sub_5,"Lambert, Reed and Valdez",590.05,443.16,2025-09-14
+PROD_000138,Intuitive didactic info-mediaries,Beauty,Beauty_Sub_5,Walton-Lee,571.02,160.87,2026-06-18
+PROD_000139,Profound grid-enabled conglomeration,Sports,Sports_Sub_4,Dalton-Griffin,929.48,392.32,2026-02-22
+PROD_000140,Monitored next generation website,Clothing,Clothing_Sub_5,"Archer, Stephens and Mathis",855.03,362.33,2026-02-06
+PROD_000141,Face-to-face dynamic toolset,Beauty,Beauty_Sub_3,Hughes-King,32.05,368.35,2025-08-05
+PROD_000142,Synergized holistic moderator,Electronics,Electronics_Sub_3,"Perkins, Miller and Mitchell",391.87,199.7,2025-09-17
+PROD_000143,Profound client-driven concept,Sports,Sports_Sub_2,Perez-Barber,573.86,374.57,2026-05-05
+PROD_000144,Pre-emptive 6thgeneration support,Electronics,Electronics_Sub_1,"Lucas, Allen and Thornton",717.93,141.19,2025-07-13
+PROD_000145,Reduced executive open system,Home & Garden,Home & Garden_Sub_1,Ferguson-Le,149.41,136.68,2025-08-05
+PROD_000146,Triple-buffered 4thgeneration info-mediaries,Beauty,Beauty_Sub_5,"Osborne, Delgado and Irwin",250.78,197.03,2025-07-17
+PROD_000147,Expanded bottom-line concept,Books,Books_Sub_3,Cole PLC,18.21,172.48,2025-10-31
+PROD_000148,Public-key interactive knowledge user,Books,Books_Sub_4,Mueller Inc,867.72,320.69,2026-02-24
+PROD_000149,Exclusive directional function,Books,Books_Sub_1,Jones Group,86.6,84.45,2026-05-14
+PROD_000150,Centralized holistic alliance,Electronics,Electronics_Sub_5,Lang PLC,708.47,230.18,2025-07-15
+PROD_000151,Automated contextually-based throughput,Books,Books_Sub_2,"Jones, White and Brooks",94.37,132.82,2025-12-10
+PROD_000152,Profound bandwidth-monitored frame,Home & Garden,Home & Garden_Sub_1,Blackburn PLC,916.4,215.72,2026-05-26
+PROD_000153,Realigned impactful benchmark,Electronics,Electronics_Sub_5,Reynolds-Turner,532.95,77.81,2025-08-12
+PROD_000154,Optimized motivating middleware,Home & Garden,Home & Garden_Sub_1,"Gilmore, Obrien and Jordan",578.74,481.45,2025-08-22
+PROD_000155,De-engineered static initiative,Home & Garden,Home & Garden_Sub_3,"Salinas, Kim and Ramirez",412.94,205.6,2026-04-28
+PROD_000156,Object-based 3rdgeneration knowledge user,Home & Garden,Home & Garden_Sub_1,Gonzalez Ltd,885.74,207.12,2025-07-26
+PROD_000157,Right-sized transitional protocol,Home & Garden,Home & Garden_Sub_5,"Wilson, Reese and Freeman",690.19,450.49,2026-02-18
+PROD_000158,Ameliorated radical instruction set,Beauty,Beauty_Sub_1,Roberts Group,397.21,478.6,2026-02-20
+PROD_000159,Reverse-engineered client-server analyzer,Home & Garden,Home & Garden_Sub_3,Anderson LLC,385.87,397.01,2026-03-20
+PROD_000160,Sharable client-server Local Area Network,Beauty,Beauty_Sub_5,"Alexander, Hull and Martin",635.82,451.39,2025-09-04
+PROD_000161,Cloned homogeneous support,Clothing,Clothing_Sub_2,"Davis, Parker and Jackson",826.49,119.94,2026-01-22
+PROD_000162,Multi-lateral regional productivity,Sports,Sports_Sub_5,Medina-Avila,972.6,168.28,2025-09-10
+PROD_000163,Centralized fault-tolerant concept,Sports,Sports_Sub_4,Lee-Brown,755.91,115.32,2025-10-19
+PROD_000164,Self-enabling bifurcated intranet,Clothing,Clothing_Sub_2,Turner Group,601.59,170.04,2025-07-09
+PROD_000165,Organic 6thgeneration focus group,Clothing,Clothing_Sub_2,Summers-Briggs,530.98,304.27,2025-08-14
+PROD_000166,Centralized stable benchmark,Home & Garden,Home & Garden_Sub_5,Hayes LLC,469.57,451.69,2026-04-26
+PROD_000167,Managed regional intranet,Sports,Sports_Sub_5,"Montes, Gonzalez and Mcmahon",327.17,7.82,2026-04-10
+PROD_000168,Business-focused empowering functionalities,Books,Books_Sub_3,Wilson and Sons,811.31,412.07,2025-10-24
+PROD_000169,Up-sized demand-driven monitoring,Clothing,Clothing_Sub_2,Whitehead Inc,850.5,380.83,2026-02-19
+PROD_000170,Centralized next generation installation,Sports,Sports_Sub_4,Wallace PLC,492.12,405.28,2026-03-25
+PROD_000171,De-engineered client-server circuit,Electronics,Electronics_Sub_4,Wagner LLC,452.13,390.46,2025-10-05
+PROD_000172,Re-contextualized asymmetric complexity,Sports,Sports_Sub_5,"Cooley, Knight and Soto",385.09,483.98,2025-11-24
+PROD_000173,Cross-platform 24/7 structure,Books,Books_Sub_4,Newman and Sons,349.86,202.42,2026-03-24
+PROD_000174,Managed executive framework,Home & Garden,Home & Garden_Sub_1,Jimenez-Fernandez,794.22,205.55,2025-12-31
+PROD_000175,Open-architected encompassing hub,Books,Books_Sub_5,Peterson-Matthews,403.88,413.66,2026-01-07
+PROD_000176,Vision-oriented background initiative,Beauty,Beauty_Sub_2,Williams Group,255.14,165.0,2026-01-15
+PROD_000177,Future-proofed 24/7 instruction set,Beauty,Beauty_Sub_3,"Johnson, Brown and Smith",557.21,225.42,2025-10-03
+PROD_000178,Virtual value-added attitude,Clothing,Clothing_Sub_2,Webb-Carpenter,374.8,38.8,2026-04-24
+PROD_000179,Upgradable upward-trending projection,Sports,Sports_Sub_3,Roth LLC,604.23,291.97,2025-08-15
+PROD_000180,Vision-oriented web-enabled migration,Beauty,Beauty_Sub_1,Brown and Sons,993.7,79.96,2025-10-14
+PROD_000181,Implemented secondary open architecture,Clothing,Clothing_Sub_4,Mccullough PLC,308.09,157.29,2025-08-10
+PROD_000182,Realigned real-time challenge,Books,Books_Sub_1,Phillips-Donovan,575.5,310.84,2026-04-12
+PROD_000183,Up-sized multimedia project,Books,Books_Sub_1,Scott LLC,264.04,497.81,2026-02-10
+PROD_000184,Enhanced 3rdgeneration open architecture,Books,Books_Sub_3,Johnson-Bowen,768.66,75.6,2025-08-13
+PROD_000185,Sharable executive focus group,Sports,Sports_Sub_4,Cox Group,127.43,408.08,2025-08-24
+PROD_000186,Horizontal value-added core,Sports,Sports_Sub_2,"Wells, Hernandez and Gordon",413.05,471.6,2025-08-06
+PROD_000187,Decentralized encompassing knowledge user,Beauty,Beauty_Sub_1,Jimenez Inc,541.32,444.52,2025-08-20
+PROD_000188,Proactive attitude-oriented extranet,Home & Garden,Home & Garden_Sub_4,"Morgan, White and Graham",729.95,410.16,2025-07-17
+PROD_000189,Function-based dynamic product,Electronics,Electronics_Sub_1,"Mccall, Cowan and Garza",588.74,268.93,2025-09-29
+PROD_000190,Programmable reciprocal matrices,Home & Garden,Home & Garden_Sub_2,Cross-Taylor,869.12,114.54,2025-09-08
+PROD_000191,Sharable uniform policy,Clothing,Clothing_Sub_1,"Salazar, Jackson and Woods",409.59,474.96,2026-06-29
+PROD_000192,Up-sized static Graphical User Interface,Home & Garden,Home & Garden_Sub_3,"Scott, Thompson and Roberts",495.0,295.82,2025-11-07
+PROD_000193,Pre-emptive foreground throughput,Electronics,Electronics_Sub_1,"Garza, Jones and Davidson",461.48,453.16,2026-06-22
+PROD_000194,Re-contextualized contextually-based analyzer,Clothing,Clothing_Sub_1,Ramirez-Griffith,399.04,217.24,2025-09-25
+PROD_000195,Vision-oriented homogeneous parallelism,Beauty,Beauty_Sub_3,Burgess Ltd,323.67,406.01,2026-05-27
+PROD_000196,Down-sized cohesive support,Electronics,Electronics_Sub_1,Huff and Sons,517.88,274.75,2025-10-11
+PROD_000197,Customizable motivating artificial intelligence,Home & Garden,Home & Garden_Sub_3,Horn-Cole,477.99,293.19,2025-12-03
+PROD_000198,Progressive fresh-thinking implementation,Books,Books_Sub_5,Martinez-Floyd,799.35,244.23,2025-11-22
+PROD_000199,Focused transitional Graphic Interface,Beauty,Beauty_Sub_1,"Johnson, Stanley and Ortiz",728.09,319.3,2026-04-18
+PROD_000200,Networked maximized migration,Beauty,Beauty_Sub_1,Wright-Mejia,703.07,143.23,2026-03-09
+PROD_000201,Organic well-modulated Graphical User Interface,Electronics,Electronics_Sub_5,Pearson PLC,763.02,208.7,2026-01-28
+PROD_000202,Optimized cohesive moratorium,Beauty,Beauty_Sub_1,Weiss PLC,694.82,117.82,2025-12-05
+PROD_000203,Fundamental mobile projection,Books,Books_Sub_3,"Davis, Perry and Clayton",537.09,438.56,2025-11-28
+PROD_000204,Seamless intangible throughput,Home & Garden,Home & Garden_Sub_1,Dodson-Fisher,141.14,18.52,2025-09-10
+PROD_000205,Balanced homogeneous database,Sports,Sports_Sub_2,Sanchez Group,671.15,29.63,2026-01-03
+PROD_000206,Enhanced hybrid monitoring,Books,Books_Sub_5,Hogan-Mcclure,997.13,427.96,2026-02-22
+PROD_000207,Vision-oriented radical parallelism,Clothing,Clothing_Sub_4,Hicks PLC,112.43,388.99,2025-12-09
+PROD_000208,Synchronized impactful hierarchy,Home & Garden,Home & Garden_Sub_2,Owens and Sons,425.93,404.97,2026-01-14
+PROD_000209,Self-enabling even-keeled orchestration,Sports,Sports_Sub_5,May-Ortega,208.31,367.64,2026-02-18
+PROD_000210,Mandatory client-server time-frame,Electronics,Electronics_Sub_4,Tate-Sparks,247.54,17.7,2025-12-16
+PROD_000211,Progressive grid-enabled protocol,Electronics,Electronics_Sub_1,Williams-Hensley,428.02,234.02,2026-06-30
+PROD_000212,Operative system-worthy time-frame,Sports,Sports_Sub_3,Gordon Group,107.07,143.64,2025-12-07
+PROD_000213,Cross-group contextually-based service-desk,Clothing,Clothing_Sub_4,"Anderson, Ramos and Hodge",743.59,344.33,2025-07-30
+PROD_000214,Customer-focused motivating adapter,Electronics,Electronics_Sub_5,Daugherty LLC,340.05,235.87,2026-01-11
+PROD_000215,Phased non-volatile orchestration,Clothing,Clothing_Sub_1,"Green, Delacruz and Rios",260.38,351.1,2026-05-11
+PROD_000216,Horizontal client-server migration,Books,Books_Sub_5,Terry-Randall,485.85,27.45,2025-09-29
+PROD_000217,Fully-configurable logistical matrices,Home & Garden,Home & Garden_Sub_3,Nguyen-Jackson,688.73,322.13,2025-10-22
+PROD_000218,Advanced analyzing implementation,Electronics,Electronics_Sub_2,"Wilson, Davis and Taylor",709.14,349.68,2025-07-08
+PROD_000219,Business-focused 5thgeneration software,Electronics,Electronics_Sub_5,"Levy, Thomas and Jones",955.47,409.4,2026-02-06
+PROD_000220,Self-enabling context-sensitive definition,Home & Garden,Home & Garden_Sub_3,Hull-Yates,732.25,149.19,2026-05-27
+PROD_000221,Synergistic optimal website,Sports,Sports_Sub_2,Luna-Rodgers,145.54,468.61,2026-06-23
+PROD_000222,Implemented neutral portal,Books,Books_Sub_3,Morrison-Lam,994.09,375.51,2026-04-06
+PROD_000223,Future-proofed even-keeled focus group,Beauty,Beauty_Sub_4,Campbell-Hernandez,134.23,286.68,2026-02-23
+PROD_000224,Quality-focused discrete extranet,Sports,Sports_Sub_3,"James, Hall and Bailey",55.48,24.46,2025-08-09
+PROD_000225,Future-proofed encompassing encoding,Beauty,Beauty_Sub_5,"Bentley, Young and Burton",940.56,297.75,2025-09-18
+PROD_000226,Seamless national middleware,Clothing,Clothing_Sub_4,"Miller, Bowen and Keller",419.23,38.05,2026-02-23
+PROD_000227,Versatile web-enabled firmware,Electronics,Electronics_Sub_3,Mcdonald Group,681.04,426.81,2025-10-14
+PROD_000228,Adaptive context-sensitive contingency,Clothing,Clothing_Sub_2,Mason-Lynch,961.23,198.01,2025-07-28
+PROD_000229,Streamlined fault-tolerant process improvement,Books,Books_Sub_4,"Walsh, Brown and Sellers",618.46,41.06,2026-02-23
+PROD_000230,Pre-emptive intermediate groupware,Books,Books_Sub_5,"Kim, Brown and Trujillo",917.59,396.63,2025-08-08
+PROD_000231,Monitored zero administration interface,Books,Books_Sub_3,"Middleton, Long and Jenkins",874.18,368.79,2026-06-21
+PROD_000232,User-centric real-time initiative,Beauty,Beauty_Sub_5,Williams-Brandt,334.28,294.95,2026-05-29
+PROD_000233,Operative even-keeled contingency,Home & Garden,Home & Garden_Sub_1,"Sharp, Hernandez and Glass",76.92,94.11,2025-09-22
+PROD_000234,Enterprise-wide cohesive help-desk,Beauty,Beauty_Sub_3,Kelly-Richardson,593.34,392.77,2025-10-21
+PROD_000235,User-centric well-modulated function,Beauty,Beauty_Sub_5,"Allen, Wood and Ingram",711.3,165.61,2026-05-19
+PROD_000236,Upgradable disintermediate algorithm,Beauty,Beauty_Sub_1,"Hamilton, Newton and Schultz",444.84,58.13,2025-12-18
+PROD_000237,Future-proofed intangible portal,Home & Garden,Home & Garden_Sub_5,Torres-Bartlett,765.19,285.56,2026-01-05
+PROD_000238,Customer-focused responsive workforce,Clothing,Clothing_Sub_2,Gonzalez and Sons,904.02,302.62,2025-09-08
+PROD_000239,Stand-alone attitude-oriented knowledge user,Clothing,Clothing_Sub_2,Woods Inc,339.69,39.36,2025-12-08
+PROD_000240,User-friendly national neural-net,Clothing,Clothing_Sub_4,"King, Johnson and Ramirez",394.65,180.29,2026-03-31
+PROD_000241,Devolved motivating core,Sports,Sports_Sub_3,Jackson Group,521.64,468.13,2025-10-08
+PROD_000242,Upgradable local portal,Clothing,Clothing_Sub_1,"Fernandez, Allen and Boyd",12.47,94.66,2025-10-04
+PROD_000243,Function-based dynamic Graphic Interface,Beauty,Beauty_Sub_1,Christensen LLC,518.61,160.23,2026-03-06
+PROD_000244,Exclusive well-modulated product,Sports,Sports_Sub_3,Gomez Group,744.04,450.17,2025-09-03
+PROD_000245,Optimized zero-defect workforce,Home & Garden,Home & Garden_Sub_3,Peterson LLC,473.87,435.15,2026-01-28
+PROD_000246,Synergistic scalable encoding,Sports,Sports_Sub_2,Smith LLC,159.24,241.19,2026-02-08
+PROD_000247,Reduced fresh-thinking utilization,Sports,Sports_Sub_4,"James, Moore and Andrews",183.16,37.11,2025-12-09
+PROD_000248,Virtual dynamic knowledgebase,Clothing,Clothing_Sub_2,Dickerson-Cohen,954.89,346.19,2025-08-05
+PROD_000249,Implemented attitude-oriented encoding,Sports,Sports_Sub_4,Logan Group,988.84,159.09,2025-08-25
+PROD_000250,Compatible systematic capacity,Home & Garden,Home & Garden_Sub_1,Clark-Wolfe,678.28,68.47,2025-09-27
+PROD_000251,Devolved multi-state protocol,Clothing,Clothing_Sub_1,Coleman Ltd,941.33,418.86,2026-01-17
+PROD_000252,Vision-oriented mission-critical neural-net,Electronics,Electronics_Sub_4,Hurst-James,253.28,207.25,2026-01-29
+PROD_000253,Adaptive zero-defect artificial intelligence,Books,Books_Sub_1,"Alexander, Stephens and Pham",640.3,63.18,2025-11-17
+PROD_000254,Centralized coherent synergy,Electronics,Electronics_Sub_2,Austin-Baker,559.45,32.24,2025-11-30
+PROD_000255,Synergistic clear-thinking capability,Clothing,Clothing_Sub_3,Jarvis and Sons,127.53,74.93,2025-10-03
+PROD_000256,Universal empowering archive,Electronics,Electronics_Sub_5,"Griffin, Harris and Guzman",47.49,430.87,2025-10-28
+PROD_000257,Monitored hybrid interface,Books,Books_Sub_4,"Colon, Lopez and Hamilton",984.15,468.52,2025-12-13
+PROD_000258,Fully-configurable zero tolerance structure,Books,Books_Sub_2,Horton Inc,461.09,203.87,2026-01-12
+PROD_000259,Intuitive empowering application,Sports,Sports_Sub_3,Salinas and Sons,180.49,267.17,2026-06-17
+PROD_000260,Object-based intermediate focus group,Home & Garden,Home & Garden_Sub_3,Hood LLC,458.62,350.54,2025-10-03
+PROD_000261,Extended scalable contingency,Electronics,Electronics_Sub_2,Stevens-Galvan,534.05,289.76,2025-09-27
+PROD_000262,Balanced upward-trending concept,Books,Books_Sub_3,Ayala-Sawyer,502.39,250.25,2025-11-03
+PROD_000263,Right-sized global challenge,Sports,Sports_Sub_4,Sellers Inc,661.82,320.6,2025-12-21
+PROD_000264,Triple-buffered modular secured line,Electronics,Electronics_Sub_5,Brown and Sons,534.16,161.17,2025-09-04
+PROD_000265,Quality-focused attitude-oriented budgetary management,Home & Garden,Home & Garden_Sub_3,Cordova Ltd,400.62,489.31,2025-08-22
+PROD_000266,Visionary global array,Beauty,Beauty_Sub_5,"Perkins, Cooper and Lowe",359.12,150.59,2026-04-18
+PROD_000267,Synchronized didactic instruction set,Books,Books_Sub_2,Love Group,601.81,77.08,2025-10-17
+PROD_000268,Robust 4thgeneration task-force,Home & Garden,Home & Garden_Sub_3,Fitzgerald-Huffman,595.69,179.32,2025-07-13
+PROD_000269,Re-engineered impactful infrastructure,Home & Garden,Home & Garden_Sub_3,Gonzalez-Harding,256.64,113.44,2025-08-21
+PROD_000270,Progressive asymmetric forecast,Sports,Sports_Sub_5,Melton Ltd,951.05,319.67,2026-04-22
+PROD_000271,Upgradable tangible throughput,Sports,Sports_Sub_4,"Lane, Barrett and Jarvis",931.31,348.47,2025-11-29
+PROD_000272,Open-source executive analyzer,Beauty,Beauty_Sub_4,"Branch, Hill and Lam",61.82,214.52,2025-07-17
+PROD_000273,Automated tertiary strategy,Beauty,Beauty_Sub_1,Mcdaniel-Mayo,659.91,472.43,2025-12-02
+PROD_000274,Programmable demand-driven artificial intelligence,Beauty,Beauty_Sub_3,Scott and Sons,879.76,38.54,2025-10-01
+PROD_000275,Streamlined radical product,Clothing,Clothing_Sub_2,Stevens-Lee,99.97,322.0,2026-01-19
+PROD_000276,Configurable clear-thinking analyzer,Beauty,Beauty_Sub_2,Gay Ltd,552.93,489.32,2026-05-11
+PROD_000277,Robust logistical productivity,Sports,Sports_Sub_1,Huber PLC,907.27,122.62,2025-07-27
+PROD_000278,Quality-focused even-keeled customer loyalty,Clothing,Clothing_Sub_4,"Wilson, Baker and Whitney",818.84,20.87,2025-11-19
+PROD_000279,Profit-focused motivating structure,Home & Garden,Home & Garden_Sub_2,Davis-Beck,87.37,459.13,2026-05-12
+PROD_000280,Configurable bifurcated workforce,Electronics,Electronics_Sub_4,Reyes-Kline,316.66,376.49,2026-05-19
+PROD_000281,Visionary uniform ability,Clothing,Clothing_Sub_3,Rodriguez-Castro,863.43,372.21,2025-07-19
+PROD_000282,Optional heuristic website,Beauty,Beauty_Sub_1,"Farrell, White and Le",248.23,244.49,2026-03-05
+PROD_000283,Networked dynamic focus group,Beauty,Beauty_Sub_3,"Thomas, Porter and Valenzuela",503.47,151.49,2025-11-22
+PROD_000284,Phased non-volatile Internet solution,Clothing,Clothing_Sub_2,Mccoy-Hays,823.41,15.18,2025-12-31
+PROD_000285,Networked analyzing alliance,Beauty,Beauty_Sub_5,"Avila, Smith and Brown",192.49,360.37,2025-09-04
+PROD_000286,Fundamental demand-driven customer loyalty,Sports,Sports_Sub_3,"Macdonald, Armstrong and Mcdonald",886.45,349.15,2026-05-10
+PROD_000287,Digitized incremental utilization,Books,Books_Sub_1,"Wilson, Frazier and Hodge",767.35,499.61,2025-10-15
+PROD_000288,Pre-emptive demand-driven circuit,Clothing,Clothing_Sub_2,Mccall Inc,173.49,305.15,2026-01-17
+PROD_000289,Operative regional throughput,Beauty,Beauty_Sub_2,Allen-Clay,219.24,170.71,2026-07-01
+PROD_000290,Programmable web-enabled task-force,Books,Books_Sub_1,Solis-Preston,994.2,117.99,2025-08-02
+PROD_000291,Up-sized composite groupware,Home & Garden,Home & Garden_Sub_1,Finley Group,972.71,197.61,2026-01-19
+PROD_000292,Total radical leverage,Electronics,Electronics_Sub_1,Gordon Group,176.96,152.57,2025-09-05
+PROD_000293,Innovative hybrid service-desk,Home & Garden,Home & Garden_Sub_5,Alvarez-Wright,960.78,374.93,2025-07-25
+PROD_000294,Managed dynamic core,Books,Books_Sub_4,Dixon-Weiss,113.78,427.83,2026-06-03
+PROD_000295,Centralized fault-tolerant archive,Clothing,Clothing_Sub_5,Brown Inc,660.42,65.82,2026-05-23
+PROD_000296,Robust fault-tolerant framework,Beauty,Beauty_Sub_4,"Miller, Whitaker and Brown",202.62,331.91,2025-10-26
+PROD_000297,Visionary clear-thinking knowledgebase,Clothing,Clothing_Sub_2,"Miranda, Hunter and Wheeler",74.38,491.53,2026-03-02
+PROD_000298,User-centric maximized database,Books,Books_Sub_5,"Douglas, Goodman and Smith",744.45,222.5,2025-10-20
+PROD_000299,Managed bifurcated alliance,Electronics,Electronics_Sub_5,"Pierce, Castro and Christian",997.83,341.76,2025-08-15
+PROD_000300,Progressive impactful toolset,Clothing,Clothing_Sub_3,"Hodge, Hartman and Mccarthy",793.0,118.85,2025-09-01
+PROD_000301,Reduced holistic time-frame,Books,Books_Sub_2,"Warner, Banks and Johns",562.04,285.28,2026-03-10
+PROD_000302,Monitored system-worthy orchestration,Home & Garden,Home & Garden_Sub_3,Murphy-Rivers,144.56,277.16,2026-04-04
+PROD_000303,Optimized client-server system engine,Electronics,Electronics_Sub_1,Dixon-Wilson,461.22,37.08,2025-12-02
+PROD_000304,Multi-channeled asymmetric firmware,Books,Books_Sub_2,Juarez-Walker,391.2,63.36,2025-09-01
+PROD_000305,Customizable 6thgeneration knowledge user,Sports,Sports_Sub_3,Mcdonald LLC,517.66,212.28,2025-12-17
+PROD_000306,Quality-focused upward-trending benchmark,Clothing,Clothing_Sub_3,"Faulkner, Fuller and Edwards",304.75,78.35,2026-04-27
+PROD_000307,Monitored stable hub,Books,Books_Sub_5,Douglas-Walker,954.83,299.52,2025-12-24
+PROD_000308,Persistent dedicated focus group,Sports,Sports_Sub_3,"Barajas, Davis and Escobar",610.15,86.85,2025-08-28
+PROD_000309,Ameliorated leadingedge strategy,Books,Books_Sub_3,Hughes-Holland,110.89,434.94,2025-09-08
+PROD_000310,Reduced multi-state protocol,Clothing,Clothing_Sub_4,Wright Group,608.55,383.48,2026-03-12
+PROD_000311,Enterprise-wide real-time frame,Electronics,Electronics_Sub_4,Ware Group,564.72,409.7,2026-01-20
+PROD_000312,Synergized 24/7 circuit,Books,Books_Sub_1,Davis-Mathis,569.46,445.03,2025-08-25
+PROD_000313,Customer-focused user-facing Graphic Interface,Books,Books_Sub_4,Berg-Juarez,597.5,203.26,2026-02-24
+PROD_000314,Configurable asymmetric interface,Clothing,Clothing_Sub_2,Dennis-Morgan,627.91,433.74,2026-06-11
+PROD_000315,Centralized 5thgeneration help-desk,Electronics,Electronics_Sub_4,Price-Fox,946.97,284.11,2026-02-26
+PROD_000316,User-friendly neutral toolset,Sports,Sports_Sub_3,Williams Inc,393.27,372.37,2026-03-28
+PROD_000317,Upgradable zero administration moratorium,Beauty,Beauty_Sub_1,Bright-Clarke,459.11,454.14,2025-08-25
+PROD_000318,Advanced clear-thinking array,Electronics,Electronics_Sub_1,"Potter, Anderson and Christensen",246.82,451.3,2026-03-17
+PROD_000319,Progressive local definition,Sports,Sports_Sub_2,Fisher and Sons,283.86,314.39,2026-02-11
+PROD_000320,Streamlined zero tolerance extranet,Beauty,Beauty_Sub_3,"Diaz, Wright and Adams",857.6,365.47,2025-12-30
+PROD_000321,Compatible even-keeled extranet,Books,Books_Sub_1,"Rivera, Gardner and Tucker",255.41,475.77,2025-08-24
+PROD_000322,Versatile 24hour concept,Sports,Sports_Sub_1,"Santiago, Vaughn and Anderson",298.9,82.34,2026-06-23
+PROD_000323,Integrated 6thgeneration utilization,Books,Books_Sub_5,"Lamb, Porter and Bass",601.48,173.85,2026-06-25
+PROD_000324,Automated eco-centric service-desk,Books,Books_Sub_4,Brown Inc,298.58,58.68,2025-08-22
+PROD_000325,Pre-emptive responsive matrix,Home & Garden,Home & Garden_Sub_4,"Jenkins, Bird and Gomez",482.31,126.82,2025-11-28
+PROD_000326,Cloned actuating ability,Beauty,Beauty_Sub_1,"Jackson, Hernandez and Joseph",828.63,284.73,2025-12-04
+PROD_000327,Realigned homogeneous standardization,Home & Garden,Home & Garden_Sub_5,"Williams, Bruce and Green",158.3,24.58,2026-04-21
+PROD_000328,Profound secondary projection,Books,Books_Sub_3,Hurley-Odom,417.12,94.72,2026-05-15
+PROD_000329,Streamlined system-worthy neural-net,Clothing,Clothing_Sub_3,"King, Hunter and Garcia",439.16,115.24,2025-12-19
+PROD_000330,Function-based systematic alliance,Electronics,Electronics_Sub_3,"Ortiz, Buchanan and Velazquez",358.01,82.05,2026-04-21
+PROD_000331,Front-line even-keeled info-mediaries,Home & Garden,Home & Garden_Sub_3,Wood-Watts,892.72,278.73,2025-08-09
+PROD_000332,Optional encompassing website,Books,Books_Sub_2,Harris-Rodriguez,602.67,187.09,2025-11-13
+PROD_000333,User-friendly national infrastructure,Home & Garden,Home & Garden_Sub_3,Gonzalez LLC,689.71,33.2,2026-04-09
+PROD_000334,Decentralized discrete instruction set,Clothing,Clothing_Sub_5,"Smith, Bartlett and Martin",271.28,25.97,2026-03-22
+PROD_000335,Total clear-thinking Local Area Network,Clothing,Clothing_Sub_2,Schmidt Inc,220.64,431.92,2026-01-01
+PROD_000336,Fundamental fresh-thinking capacity,Sports,Sports_Sub_3,Wood LLC,792.54,245.96,2025-11-02
+PROD_000337,Programmable analyzing process improvement,Clothing,Clothing_Sub_4,"Chavez, Graves and Perry",419.43,260.92,2026-03-22
+PROD_000338,Exclusive client-driven alliance,Electronics,Electronics_Sub_2,"Potter, Barber and Guzman",586.35,421.9,2026-01-10
+PROD_000339,Upgradable national time-frame,Electronics,Electronics_Sub_3,"Evans, Alvarez and Bennett",698.9,483.68,2026-01-21
+PROD_000340,Synchronized eco-centric artificial intelligence,Sports,Sports_Sub_5,"Robertson, Rivera and Cooper",163.76,456.08,2025-12-09
+PROD_000341,Profit-focused upward-trending focus group,Clothing,Clothing_Sub_1,Cordova-Clark,586.87,176.85,2025-11-20
+PROD_000342,Cross-platform systematic matrices,Beauty,Beauty_Sub_4,"Abbott, Newman and Watts",365.31,56.47,2025-11-14
+PROD_000343,Cross-platform multi-tasking system engine,Home & Garden,Home & Garden_Sub_3,"Sullivan, Cobb and Walker",772.42,312.18,2026-04-27
+PROD_000344,Team-oriented upward-trending info-mediaries,Sports,Sports_Sub_4,Smith-Guerrero,791.36,221.2,2026-03-25
+PROD_000345,Team-oriented modular array,Clothing,Clothing_Sub_2,"Henderson, Ford and Wright",957.6,295.55,2026-01-04
+PROD_000346,Universal neutral Local Area Network,Sports,Sports_Sub_3,"Baxter, Pruitt and Gilbert",773.23,218.35,2026-03-06
+PROD_000347,Polarized tertiary strategy,Sports,Sports_Sub_4,"Osborn, George and Hughes",978.67,287.91,2026-04-08
+PROD_000348,Intuitive 24hour collaboration,Books,Books_Sub_1,Reeves-Davis,261.37,26.35,2025-09-13
+PROD_000349,Secured radical secured line,Electronics,Electronics_Sub_1,"Lam, Fitzgerald and Allen",207.86,236.44,2026-04-30
+PROD_000350,Object-based well-modulated support,Sports,Sports_Sub_2,Mitchell LLC,594.9,489.52,2025-12-03
+PROD_000351,Face-to-face 5thgeneration model,Sports,Sports_Sub_2,Simpson-Walker,746.98,422.38,2025-08-02
+PROD_000352,Robust demand-driven project,Home & Garden,Home & Garden_Sub_4,Lewis-Jackson,739.35,294.03,2026-02-11
+PROD_000353,Front-line bifurcated product,Clothing,Clothing_Sub_4,Hall-Santiago,336.39,397.3,2025-12-27
+PROD_000354,Balanced local policy,Home & Garden,Home & Garden_Sub_5,English Ltd,659.5,327.59,2025-10-21
+PROD_000355,Realigned local extranet,Clothing,Clothing_Sub_3,Wells-Smith,370.45,194.22,2026-05-12
+PROD_000356,Mandatory zero administration database,Electronics,Electronics_Sub_3,Glover Inc,72.86,100.84,2025-08-21
+PROD_000357,Automated demand-driven contingency,Sports,Sports_Sub_3,"Moore, Perez and Brock",975.99,320.41,2025-08-06
+PROD_000358,Compatible composite Local Area Network,Clothing,Clothing_Sub_1,Rivera Group,552.8,128.35,2026-03-29
+PROD_000359,Digitized didactic customer loyalty,Sports,Sports_Sub_1,English and Sons,347.87,211.65,2026-02-27
+PROD_000360,Distributed uniform analyzer,Clothing,Clothing_Sub_2,"Chapman, Ross and Petersen",954.55,198.58,2025-09-13
+PROD_000361,Focused well-modulated installation,Sports,Sports_Sub_3,Eaton LLC,495.58,72.27,2025-07-01
+PROD_000362,Configurable analyzing toolset,Books,Books_Sub_3,Lambert Inc,494.68,394.43,2026-04-22
+PROD_000363,Extended web-enabled architecture,Electronics,Electronics_Sub_4,Gibson-Mosley,841.58,364.57,2025-08-01
+PROD_000364,Secured client-server initiative,Beauty,Beauty_Sub_5,"Ross, Lopez and Peters",183.62,178.54,2026-06-11
+PROD_000365,Quality-focused impactful analyzer,Books,Books_Sub_3,Shaw Inc,744.29,355.57,2025-10-24
+PROD_000366,Reactive real-time approach,Books,Books_Sub_4,"Nelson, Gonzalez and Young",71.71,473.18,2026-04-13
+PROD_000367,Devolved value-added data-warehouse,Electronics,Electronics_Sub_2,"Cooper, Moore and Cantrell",740.48,391.69,2026-05-16
+PROD_000368,Multi-channeled fresh-thinking middleware,Sports,Sports_Sub_1,Andrade-York,580.09,433.94,2025-07-28
+PROD_000369,Adaptive client-server superstructure,Books,Books_Sub_1,Reed and Sons,197.06,47.94,2025-07-28
+PROD_000370,Open-source tertiary info-mediaries,Sports,Sports_Sub_1,Whitaker-Jones,507.06,169.11,2026-02-21
+PROD_000371,Ameliorated neutral strategy,Home & Garden,Home & Garden_Sub_5,Bennett and Sons,292.36,345.66,2025-11-23
+PROD_000372,Self-enabling hybrid product,Electronics,Electronics_Sub_1,Tyler-Smith,673.03,405.92,2026-05-18
+PROD_000373,Diverse asynchronous installation,Books,Books_Sub_1,Marshall-Yates,389.83,499.47,2025-09-25
+PROD_000374,Optional bandwidth-monitored strategy,Home & Garden,Home & Garden_Sub_5,"Wright, Beck and Davis",710.61,63.19,2025-11-17
+PROD_000375,Grass-roots logistical firmware,Beauty,Beauty_Sub_5,Padilla PLC,303.19,181.58,2025-11-18
+PROD_000376,Fundamental zero administration complexity,Sports,Sports_Sub_3,"Lopez, Walker and Cameron",52.91,119.09,2025-10-29
+PROD_000377,Re-engineered contextually-based support,Clothing,Clothing_Sub_1,Lewis-Fuentes,925.28,79.34,2026-03-01
+PROD_000378,Mandatory contextually-based knowledge user,Clothing,Clothing_Sub_2,"Roy, White and Campbell",174.58,73.48,2026-02-09
+PROD_000379,Adaptive executive firmware,Home & Garden,Home & Garden_Sub_4,Wright-Robinson,810.21,97.2,2026-03-04
+PROD_000380,Compatible clear-thinking strategy,Home & Garden,Home & Garden_Sub_4,"Howard, Moore and Horne",972.04,311.33,2026-03-17
+PROD_000381,Synergistic cohesive encoding,Electronics,Electronics_Sub_2,Smith-Steele,62.49,28.62,2025-07-08
+PROD_000382,Multi-channeled stable productivity,Clothing,Clothing_Sub_2,Carpenter Group,601.74,95.91,2026-06-30
+PROD_000383,Mandatory radical policy,Sports,Sports_Sub_5,"Garcia, Obrien and Massey",932.13,417.28,2026-06-27
+PROD_000384,Enterprise-wide well-modulated synergy,Electronics,Electronics_Sub_2,Mcdonald Ltd,768.35,394.75,2025-08-24
+PROD_000385,Persevering homogeneous architecture,Clothing,Clothing_Sub_4,Mullen-Gardner,555.7,374.38,2026-01-27
+PROD_000386,Fundamental zero tolerance archive,Sports,Sports_Sub_4,"Smith, Mcconnell and Simpson",261.1,323.38,2026-04-24
+PROD_000387,Enhanced system-worthy collaboration,Electronics,Electronics_Sub_1,"Warner, Hammond and Macdonald",615.75,97.03,2025-09-12
+PROD_000388,Down-sized solution-oriented collaboration,Sports,Sports_Sub_4,"Jensen, David and Williams",534.66,421.48,2026-02-10
+PROD_000389,Ergonomic neutral toolset,Clothing,Clothing_Sub_2,Hall-Hobbs,383.91,402.14,2025-08-26
+PROD_000390,Streamlined mobile solution,Home & Garden,Home & Garden_Sub_5,Olson-Sherman,627.07,393.65,2025-08-23
+PROD_000391,Reduced mission-critical infrastructure,Home & Garden,Home & Garden_Sub_1,Lane PLC,61.52,238.46,2025-09-05
+PROD_000392,Team-oriented object-oriented emulation,Home & Garden,Home & Garden_Sub_2,Nguyen-Clarke,552.56,470.43,2026-06-08
+PROD_000393,Ameliorated bandwidth-monitored archive,Clothing,Clothing_Sub_4,"King, Castillo and Dodson",788.88,242.8,2025-08-18
+PROD_000394,Virtual asynchronous time-frame,Electronics,Electronics_Sub_2,Bean Group,851.83,342.37,2026-03-23
+PROD_000395,Organic neutral toolset,Home & Garden,Home & Garden_Sub_4,Melton LLC,856.29,141.9,2026-04-19
+PROD_000396,Customizable non-volatile middleware,Books,Books_Sub_4,Ellis Group,402.61,189.41,2026-03-26
+PROD_000397,Sharable background circuit,Home & Garden,Home & Garden_Sub_2,Nichols Inc,640.36,217.01,2025-12-04
+PROD_000398,Centralized zero tolerance website,Home & Garden,Home & Garden_Sub_4,Murphy LLC,148.92,10.83,2026-05-23
+PROD_000399,Profound upward-trending hardware,Beauty,Beauty_Sub_2,Mccarthy-Guerrero,334.56,389.99,2026-01-01
+PROD_000400,Upgradable explicit system engine,Home & Garden,Home & Garden_Sub_4,Johnson and Sons,305.2,338.18,2025-11-09
+PROD_000401,Decentralized leadingedge attitude,Sports,Sports_Sub_1,"Reyes, Davis and Jones",23.36,170.88,2026-02-24
+PROD_000402,Visionary modular leverage,Home & Garden,Home & Garden_Sub_2,Ray-Estrada,672.03,189.61,2026-02-28
+PROD_000403,Persevering leadingedge process improvement,Beauty,Beauty_Sub_3,Glover Group,258.46,216.57,2026-04-12
+PROD_000404,Organic full-range frame,Beauty,Beauty_Sub_4,Stewart-Case,668.76,401.94,2025-11-05
+PROD_000405,Extended intermediate archive,Electronics,Electronics_Sub_4,Woodard PLC,385.75,404.05,2025-09-23
+PROD_000406,Seamless stable portal,Clothing,Clothing_Sub_1,Adkins-Smith,676.18,253.63,2025-10-25
+PROD_000407,Integrated asynchronous functionalities,Books,Books_Sub_4,Mcdaniel-Harris,316.05,184.54,2025-12-15
+PROD_000408,Devolved fresh-thinking frame,Books,Books_Sub_2,"Howard, Davis and Johnson",364.92,309.66,2025-10-19
+PROD_000409,Open-source grid-enabled installation,Clothing,Clothing_Sub_2,Taylor-Payne,155.78,460.54,2025-10-22
+PROD_000410,Multi-lateral high-level open system,Electronics,Electronics_Sub_2,Stewart PLC,860.72,166.16,2025-08-15
+PROD_000411,Monitored upward-trending frame,Sports,Sports_Sub_3,Sellers LLC,513.53,67.56,2025-07-18
+PROD_000412,Cross-group optimal matrix,Electronics,Electronics_Sub_1,"Mendoza, Duke and Thomas",605.55,158.6,2025-09-01
+PROD_000413,Realigned upward-trending Internet solution,Books,Books_Sub_2,"Mason, Foster and Barnett",490.88,430.84,2025-07-13
+PROD_000414,Fully-configurable global capability,Clothing,Clothing_Sub_2,Ross Group,991.55,211.87,2025-11-20
+PROD_000415,Compatible neutral system engine,Books,Books_Sub_1,Lee-Matthews,248.82,315.34,2025-10-29
+PROD_000416,Focused background methodology,Clothing,Clothing_Sub_4,"Norris, Taylor and Roberts",818.55,195.64,2025-12-09
+PROD_000417,Cross-group intermediate success,Electronics,Electronics_Sub_5,"Cox, Lewis and Foster",668.47,406.04,2025-07-21
+PROD_000418,Multi-lateral logistical leverage,Home & Garden,Home & Garden_Sub_1,Brewer PLC,355.03,398.37,2026-05-26
+PROD_000419,Sharable hybrid Graphic Interface,Sports,Sports_Sub_5,Hunter-Walker,676.33,366.1,2025-09-30
+PROD_000420,Visionary directional application,Books,Books_Sub_3,Thompson Ltd,989.44,255.02,2025-11-01
+PROD_000421,Configurable methodical application,Home & Garden,Home & Garden_Sub_3,Davis Group,505.08,371.6,2026-05-12
+PROD_000422,Versatile explicit capability,Clothing,Clothing_Sub_1,Russell LLC,186.78,400.39,2025-09-30
+PROD_000423,Re-engineered content-based parallelism,Beauty,Beauty_Sub_2,"Sullivan, Doyle and Wallace",884.14,387.11,2026-01-10
+PROD_000424,Function-based user-facing migration,Clothing,Clothing_Sub_3,Collier Group,283.08,207.49,2026-03-24
+PROD_000425,Upgradable interactive hardware,Books,Books_Sub_4,"Sullivan, Stanley and Morgan",184.2,378.88,2026-06-11
+PROD_000426,Configurable didactic utilization,Sports,Sports_Sub_2,Adams-George,12.54,115.49,2026-04-15
+PROD_000427,Pre-emptive bi-directional contingency,Beauty,Beauty_Sub_3,Reed-Thomas,403.55,164.33,2025-09-11
+PROD_000428,Universal asynchronous collaboration,Books,Books_Sub_5,Dixon Ltd,386.48,424.58,2026-02-21
+PROD_000429,Phased intangible neural-net,Sports,Sports_Sub_1,Glover-Barton,530.74,191.7,2026-05-02
+PROD_000430,Upgradable coherent help-desk,Books,Books_Sub_4,"Ortiz, Gonzalez and Montgomery",850.74,57.16,2026-01-04
+PROD_000431,Polarized grid-enabled open architecture,Beauty,Beauty_Sub_4,"Atkins, Evans and Simmons",327.1,112.49,2026-02-15
+PROD_000432,Mandatory national groupware,Beauty,Beauty_Sub_2,Murray LLC,970.28,386.92,2026-03-03
+PROD_000433,Versatile fault-tolerant website,Beauty,Beauty_Sub_5,Patrick-Ward,106.48,70.0,2026-02-26
+PROD_000434,Face-to-face fresh-thinking complexity,Sports,Sports_Sub_5,Price-Gallegos,652.58,49.92,2025-11-21
+PROD_000435,Vision-oriented 24hour paradigm,Books,Books_Sub_5,Rodriguez-Mooney,772.62,175.44,2026-06-13
+PROD_000436,Devolved 6thgeneration time-frame,Home & Garden,Home & Garden_Sub_2,"Sosa, Buchanan and Short",46.29,298.98,2025-09-14
+PROD_000437,Cross-group 6thgeneration alliance,Clothing,Clothing_Sub_2,Finley-Thompson,377.05,403.11,2026-02-14
+PROD_000438,Diverse optimal throughput,Sports,Sports_Sub_4,"Miller, Brown and Marquez",625.92,56.79,2026-01-26
+PROD_000439,Function-based logistical info-mediaries,Electronics,Electronics_Sub_1,Barrett-Edwards,730.09,414.33,2026-04-03
+PROD_000440,Secured 24/7 encoding,Sports,Sports_Sub_1,"Robinson, Wolfe and Mahoney",511.66,458.69,2026-02-19
+PROD_000441,Synergistic value-added algorithm,Beauty,Beauty_Sub_1,"Romero, Smith and May",955.24,495.21,2026-02-01
+PROD_000442,User-friendly motivating structure,Sports,Sports_Sub_1,Turner Inc,840.38,235.12,2025-10-23
+PROD_000443,Streamlined asymmetric process improvement,Books,Books_Sub_5,Nelson Group,32.87,134.75,2026-01-12
+PROD_000444,Profound full-range workforce,Electronics,Electronics_Sub_4,Montgomery LLC,816.57,402.34,2026-04-09
+PROD_000445,Enhanced mobile capability,Sports,Sports_Sub_5,Vega-Rice,853.02,321.02,2026-01-31
+PROD_000446,Ergonomic bifurcated framework,Clothing,Clothing_Sub_3,"Williams, Miller and Thompson",489.22,378.35,2026-02-07
+PROD_000447,Distributed incremental help-desk,Home & Garden,Home & Garden_Sub_1,"Mccann, Glass and White",460.86,387.37,2025-11-23
+PROD_000448,Enhanced responsive challenge,Beauty,Beauty_Sub_4,"Smith, Stevens and Rodriguez",146.76,411.73,2026-01-18
+PROD_000449,Enterprise-wide well-modulated access,Home & Garden,Home & Garden_Sub_5,Henderson-Barnes,453.81,67.15,2025-07-29
+PROD_000450,Ameliorated stable strategy,Sports,Sports_Sub_1,Montoya Ltd,37.16,357.3,2026-05-07
+PROD_000451,Adaptive 4thgeneration database,Sports,Sports_Sub_3,Warren-Reed,585.23,389.47,2025-09-01
+PROD_000452,Customer-focused leadingedge forecast,Beauty,Beauty_Sub_3,Ferguson-French,12.03,143.09,2025-12-02
+PROD_000453,Reverse-engineered stable application,Clothing,Clothing_Sub_2,"Edwards, Espinoza and Perry",284.59,105.75,2026-03-07
+PROD_000454,Visionary systemic throughput,Beauty,Beauty_Sub_1,White LLC,754.01,336.49,2026-06-09
+PROD_000455,Extended 24hour ability,Clothing,Clothing_Sub_3,Harris-West,950.36,25.48,2025-11-19
+PROD_000456,Customizable national algorithm,Books,Books_Sub_4,"Davis, Cohen and Delgado",303.1,498.62,2026-02-13
+PROD_000457,Expanded uniform superstructure,Electronics,Electronics_Sub_4,Edwards Group,906.5,466.54,2026-04-21
+PROD_000458,Multi-tiered responsive data-warehouse,Home & Garden,Home & Garden_Sub_2,Goodman-Lucero,685.76,246.48,2026-07-01
+PROD_000459,Polarized 24/7 migration,Home & Garden,Home & Garden_Sub_2,"Carroll, Hull and Robinson",810.5,96.81,2025-09-01
+PROD_000460,Optional scalable attitude,Beauty,Beauty_Sub_5,Meyers Ltd,45.75,159.47,2026-03-11
+PROD_000461,Right-sized modular circuit,Electronics,Electronics_Sub_4,Ortiz-Barnett,248.46,473.81,2026-02-14
+PROD_000462,Multi-layered multimedia solution,Clothing,Clothing_Sub_3,"Chapman, Gonzalez and Reyes",854.52,271.4,2026-02-04
+PROD_000463,Re-engineered 24/7 pricing structure,Books,Books_Sub_2,Molina-Hanson,259.87,301.7,2026-02-24
+PROD_000464,Managed bandwidth-monitored flexibility,Beauty,Beauty_Sub_2,Burke-Torres,437.42,5.83,2026-04-03
+PROD_000465,Expanded national emulation,Sports,Sports_Sub_4,"Johnson, Ross and Clark",639.19,250.11,2025-07-17
+PROD_000466,Configurable grid-enabled service-desk,Beauty,Beauty_Sub_3,Mclean-Terry,549.81,426.01,2025-11-07
+PROD_000467,Multi-layered mission-critical array,Beauty,Beauty_Sub_5,Holmes Inc,447.72,440.85,2025-12-03
+PROD_000468,Fully-configurable encompassing task-force,Books,Books_Sub_4,Dudley-Hall,303.79,76.51,2026-03-15
+PROD_000469,Customizable interactive extranet,Books,Books_Sub_5,"Patel, Brown and Thompson",942.72,314.65,2026-04-18
+PROD_000470,Balanced national circuit,Clothing,Clothing_Sub_3,Castillo-Butler,394.42,224.81,2026-03-08
+PROD_000471,Persistent neutral challenge,Beauty,Beauty_Sub_5,Wood-West,401.07,18.95,2026-03-28
+PROD_000472,Public-key non-volatile pricing structure,Home & Garden,Home & Garden_Sub_2,"Martinez, Brown and Mack",105.24,429.38,2026-02-13
+PROD_000473,Synergistic motivating hierarchy,Books,Books_Sub_4,"Harris, Bartlett and Ramos",256.8,357.18,2026-04-12
+PROD_000474,Cross-group responsive software,Electronics,Electronics_Sub_4,Villarreal and Sons,437.04,177.76,2025-11-16
+PROD_000475,Polarized multi-tasking frame,Beauty,Beauty_Sub_3,"Murray, Mason and Morgan",973.77,318.79,2025-08-20
+PROD_000476,Universal object-oriented synergy,Books,Books_Sub_5,"Jenkins, Haynes and Davis",372.32,191.05,2026-02-06
+PROD_000477,Switchable encompassing access,Books,Books_Sub_3,Hill-Whitaker,200.56,414.45,2026-05-19
+PROD_000478,Stand-alone coherent forecast,Clothing,Clothing_Sub_3,Johnson-Thornton,725.95,128.37,2026-05-14
+PROD_000479,Implemented motivating superstructure,Books,Books_Sub_1,Stephenson PLC,535.71,349.82,2025-07-06
+PROD_000480,Compatible background structure,Electronics,Electronics_Sub_2,Fitzgerald Inc,62.32,441.55,2026-01-28
+PROD_000481,Inverse optimizing adapter,Home & Garden,Home & Garden_Sub_4,Gilbert PLC,421.2,464.68,2026-01-28
+PROD_000482,Horizontal fresh-thinking projection,Home & Garden,Home & Garden_Sub_2,"Thomas, Jones and Torres",532.13,488.89,2026-01-16
+PROD_000483,Profound 5thgeneration forecast,Books,Books_Sub_3,"Taylor, Miller and Boone",243.25,391.37,2025-11-29
+PROD_000484,Switchable interactive model,Books,Books_Sub_1,Sanders-Sawyer,360.25,187.16,2025-07-18
+PROD_000485,Multi-tiered national process improvement,Books,Books_Sub_1,Smith-Gomez,952.4,449.66,2025-10-08
+PROD_000486,Face-to-face coherent help-desk,Books,Books_Sub_4,"Vasquez, Nguyen and Johnson",848.38,229.42,2026-06-05
+PROD_000487,Persistent stable interface,Electronics,Electronics_Sub_3,Herring Ltd,615.62,83.53,2026-01-10
+PROD_000488,Team-oriented scalable software,Sports,Sports_Sub_3,"White, Harrison and Gardner",642.55,182.57,2025-12-30
+PROD_000489,Fully-configurable grid-enabled intranet,Home & Garden,Home & Garden_Sub_5,Frank-Ramos,708.86,354.86,2025-08-11
+PROD_000490,Profit-focused local moderator,Sports,Sports_Sub_3,Thomas PLC,391.7,101.72,2026-02-25
+PROD_000491,Automated national instruction set,Books,Books_Sub_1,Sawyer Inc,970.93,91.82,2025-09-24
+PROD_000492,Profit-focused leadingedge collaboration,Electronics,Electronics_Sub_1,"Russell, Case and Jones",346.58,142.6,2025-10-24
+PROD_000493,Fundamental 6thgeneration policy,Books,Books_Sub_4,Smith-Robinson,31.95,224.21,2025-07-14
+PROD_000494,Upgradable tertiary info-mediaries,Home & Garden,Home & Garden_Sub_2,"Goodwin, Brown and Garcia",329.45,279.84,2026-05-29
+PROD_000495,Visionary demand-driven matrix,Beauty,Beauty_Sub_3,"Cunningham, Hill and Jensen",419.9,207.48,2026-02-09
+PROD_000496,Exclusive context-sensitive knowledgebase,Clothing,Clothing_Sub_5,"Gutierrez, Villanueva and Kelley",618.62,439.58,2026-06-22
+PROD_000497,Monitored executive moratorium,Books,Books_Sub_4,Rogers-Jackson,484.09,124.55,2026-03-09
+PROD_000498,Function-based uniform pricing structure,Home & Garden,Home & Garden_Sub_1,Martin Group,940.71,315.08,2026-03-06
+PROD_000499,Up-sized 4thgeneration solution,Electronics,Electronics_Sub_5,"Clark, Henderson and Downs",436.31,183.52,2025-09-01
+PROD_000500,Networked scalable framework,Home & Garden,Home & Garden_Sub_2,Wyatt LLC,121.66,65.67,2026-06-20
+PROD_000501,Virtual context-sensitive parallelism,Electronics,Electronics_Sub_1,Coleman Inc,585.59,46.51,2026-05-29
+PROD_000502,Open-source 5thgeneration extranet,Clothing,Clothing_Sub_2,"Harrison, Contreras and Hill",270.18,331.64,2026-05-14
+PROD_000503,Triple-buffered upward-trending task-force,Sports,Sports_Sub_2,Cook-Robertson,929.89,307.32,2026-04-13
+PROD_000504,Ergonomic hybrid benchmark,Home & Garden,Home & Garden_Sub_4,Davis-Dean,167.71,186.7,2025-08-15
+PROD_000505,Multi-tiered maximized structure,Electronics,Electronics_Sub_2,Smith-Miller,978.74,494.29,2025-08-20
+PROD_000506,Horizontal explicit emulation,Electronics,Electronics_Sub_1,"Chandler, Payne and Campbell",449.58,463.09,2025-10-31
+PROD_000507,Focused 3rdgeneration hardware,Books,Books_Sub_5,Golden-Barton,152.22,340.1,2025-12-07
+PROD_000508,Customizable multi-state process improvement,Sports,Sports_Sub_5,Montes-Smith,640.76,425.43,2025-09-15
+PROD_000509,Customizable leadingedge challenge,Home & Garden,Home & Garden_Sub_5,Butler-Schmitt,926.45,29.95,2025-11-14
+PROD_000510,Up-sized web-enabled contingency,Home & Garden,Home & Garden_Sub_2,"Gonzalez, Chan and Williams",271.97,269.63,2025-10-07
+PROD_000511,Visionary foreground throughput,Clothing,Clothing_Sub_2,Moore-Turner,144.92,245.32,2025-10-01
+PROD_000512,Fully-configurable upward-trending time-frame,Beauty,Beauty_Sub_3,Blair-Henderson,210.41,362.2,2025-07-26
+PROD_000513,User-friendly even-keeled matrix,Electronics,Electronics_Sub_4,"Hanson, Rose and Lee",63.26,56.2,2026-02-08
+PROD_000514,Total value-added core,Sports,Sports_Sub_5,Cardenas Ltd,508.77,122.07,2025-11-05
+PROD_000515,Polarized web-enabled productivity,Beauty,Beauty_Sub_2,Lopez Inc,783.85,68.96,2025-12-30
+PROD_000516,Self-enabling bottom-line orchestration,Home & Garden,Home & Garden_Sub_1,Santiago-Johnson,441.66,157.02,2026-03-13
+PROD_000517,Focused context-sensitive success,Electronics,Electronics_Sub_2,"Torres, Owens and Bell",161.23,229.78,2025-07-02
+PROD_000518,Visionary web-enabled approach,Electronics,Electronics_Sub_4,Perez and Sons,235.57,168.8,2026-04-08
+PROD_000519,Realigned regional Local Area Network,Clothing,Clothing_Sub_2,Olson Inc,422.52,162.99,2026-01-06
+PROD_000520,Phased fresh-thinking service-desk,Sports,Sports_Sub_1,Hawkins-Lawson,516.95,255.35,2025-08-13
+PROD_000521,Secured asynchronous benchmark,Clothing,Clothing_Sub_5,Dawson Group,853.81,73.63,2026-01-18
+PROD_000522,Progressive attitude-oriented budgetary management,Books,Books_Sub_3,Shaw-Duncan,800.35,397.13,2026-03-28
+PROD_000523,Adaptive bi-directional artificial intelligence,Beauty,Beauty_Sub_2,Johnson Inc,19.74,349.91,2025-12-26
+PROD_000524,Open-source tangible collaboration,Books,Books_Sub_4,Ramos Inc,306.93,40.42,2026-04-20
+PROD_000525,Synergized web-enabled throughput,Home & Garden,Home & Garden_Sub_2,Harrison-Cowan,817.86,442.49,2025-07-29
+PROD_000526,Ameliorated scalable focus group,Books,Books_Sub_4,Thomas LLC,508.12,492.97,2026-02-20
+PROD_000527,Mandatory fault-tolerant website,Beauty,Beauty_Sub_3,Ruiz Inc,58.47,420.35,2026-01-24
+PROD_000528,Profound upward-trending system engine,Books,Books_Sub_2,Hill-Edwards,924.7,374.03,2025-12-17
+PROD_000529,Mandatory 24/7 ability,Clothing,Clothing_Sub_2,"Owens, Gillespie and Kent",109.14,241.32,2026-02-10
+PROD_000530,Multi-layered global support,Beauty,Beauty_Sub_3,Humphrey-Roth,115.39,57.23,2026-03-01
+PROD_000531,Streamlined holistic monitoring,Home & Garden,Home & Garden_Sub_1,Montgomery-Miles,997.98,445.05,2025-11-26
+PROD_000532,Switchable system-worthy synergy,Home & Garden,Home & Garden_Sub_5,Baker PLC,250.44,480.12,2026-04-10
+PROD_000533,Enterprise-wide context-sensitive hub,Electronics,Electronics_Sub_2,"Church, Hernandez and Hayes",766.28,369.65,2025-09-19
+PROD_000534,Up-sized didactic Local Area Network,Home & Garden,Home & Garden_Sub_1,Walton-Hayes,541.1,69.79,2026-03-25
+PROD_000535,Sharable coherent moderator,Home & Garden,Home & Garden_Sub_4,Aguilar-Aguilar,471.61,431.6,2026-06-15
+PROD_000536,Fundamental foreground moderator,Books,Books_Sub_2,"Cook, Nguyen and Leblanc",475.69,44.05,2025-10-19
+PROD_000537,Profound fresh-thinking support,Books,Books_Sub_4,"Holmes, Miller and Turner",277.81,174.84,2026-01-26
+PROD_000538,Focused intangible architecture,Clothing,Clothing_Sub_1,"Bridges, Cooper and Gonzalez",995.75,471.74,2025-08-02
+PROD_000539,Pre-emptive web-enabled open system,Sports,Sports_Sub_4,Meyers and Sons,333.77,433.39,2026-07-01
+PROD_000540,Profound disintermediate budgetary management,Books,Books_Sub_1,Shaw Ltd,680.91,40.24,2026-06-19
+PROD_000541,Balanced tertiary analyzer,Books,Books_Sub_2,Johnson-Hays,695.17,132.58,2025-11-06
+PROD_000542,Reduced zero tolerance definition,Books,Books_Sub_3,"Knight, Turner and Murphy",980.63,70.9,2025-11-25
+PROD_000543,Upgradable heuristic extranet,Beauty,Beauty_Sub_1,Rhodes-Brown,179.49,97.23,2026-05-01
+PROD_000544,Re-engineered dynamic hardware,Home & Garden,Home & Garden_Sub_3,Ross-Moore,470.9,102.44,2025-07-01
+PROD_000545,Inverse optimizing leverage,Electronics,Electronics_Sub_2,Whitaker-Hill,390.49,270.45,2026-01-12
+PROD_000546,Expanded systematic hub,Beauty,Beauty_Sub_2,Mueller-Morris,249.89,96.83,2025-07-24
+PROD_000547,Profit-focused asymmetric Local Area Network,Beauty,Beauty_Sub_2,Johnson LLC,418.86,228.65,2025-10-11
+PROD_000548,Networked discrete productivity,Sports,Sports_Sub_2,Ayers Inc,866.58,298.62,2026-06-08
+PROD_000549,Seamless 24hour attitude,Home & Garden,Home & Garden_Sub_3,Norris Inc,426.8,477.38,2025-12-08
+PROD_000550,Synergized human-resource secured line,Home & Garden,Home & Garden_Sub_5,Curry-Winters,469.22,151.32,2025-07-19
+PROD_000551,Operative upward-trending circuit,Sports,Sports_Sub_5,"King, Cardenas and Allen",713.71,37.67,2026-01-20
+PROD_000552,Profit-focused eco-centric data-warehouse,Books,Books_Sub_3,"Reed, Humphrey and Rangel",290.75,139.18,2026-03-29
+PROD_000553,User-friendly bottom-line array,Home & Garden,Home & Garden_Sub_4,"Riley, Cooper and Roberts",143.52,212.89,2026-03-13
+PROD_000554,Polarized local encryption,Books,Books_Sub_2,Hardin-Bruce,12.54,432.6,2026-05-27
+PROD_000555,Sharable bottom-line paradigm,Clothing,Clothing_Sub_1,"Pruitt, Williams and Turner",446.09,81.62,2026-05-04
+PROD_000556,Innovative 6thgeneration success,Home & Garden,Home & Garden_Sub_5,Alvarez-Wright,808.46,303.6,2025-09-23
+PROD_000557,Synergized systemic info-mediaries,Home & Garden,Home & Garden_Sub_5,"Diaz, King and Jensen",594.65,272.75,2025-10-07
+PROD_000558,Multi-layered mobile initiative,Electronics,Electronics_Sub_4,Garza and Sons,364.42,445.04,2026-01-19
+PROD_000559,Centralized demand-driven secured line,Sports,Sports_Sub_2,Ward Ltd,339.05,233.97,2025-12-11
+PROD_000560,Total multimedia paradigm,Beauty,Beauty_Sub_1,Mays Ltd,344.11,254.78,2026-02-03
+PROD_000561,Cloned incremental paradigm,Sports,Sports_Sub_2,Murray-Davis,814.72,44.3,2026-01-16
+PROD_000562,Exclusive solution-oriented forecast,Home & Garden,Home & Garden_Sub_4,Brooks-Welch,473.73,472.65,2025-07-24
+PROD_000563,Fundamental eco-centric complexity,Sports,Sports_Sub_1,"Smith, Murphy and Gould",330.7,86.68,2025-07-18
+PROD_000564,Multi-lateral system-worthy functionalities,Clothing,Clothing_Sub_4,Lawson Ltd,887.53,380.49,2025-12-05
+PROD_000565,Managed dynamic secured line,Books,Books_Sub_3,Hernandez Ltd,65.94,455.96,2026-06-13
+PROD_000566,Organic responsive website,Home & Garden,Home & Garden_Sub_2,Burns LLC,135.86,14.78,2025-07-19
+PROD_000567,Up-sized full-range task-force,Clothing,Clothing_Sub_4,Mathis LLC,717.35,33.78,2025-11-30
+PROD_000568,Public-key optimizing challenge,Home & Garden,Home & Garden_Sub_2,Martin Inc,958.29,251.8,2026-04-21
+PROD_000569,Monitored composite attitude,Home & Garden,Home & Garden_Sub_4,Reese Inc,811.09,33.03,2026-03-08
+PROD_000570,Centralized optimal initiative,Electronics,Electronics_Sub_1,"Jackson, House and Walker",989.12,157.01,2025-11-17
+PROD_000571,Exclusive empowering migration,Books,Books_Sub_4,Burnett-Ross,283.69,129.1,2026-06-05
+PROD_000572,Reverse-engineered hybrid help-desk,Books,Books_Sub_1,Ward-Cervantes,651.4,91.15,2025-12-21
+PROD_000573,Realigned human-resource artificial intelligence,Sports,Sports_Sub_2,"Jones, Ball and Robinson",774.18,257.23,2026-03-13
+PROD_000574,De-engineered upward-trending projection,Beauty,Beauty_Sub_3,"Parsons, Wilson and Williams",834.87,406.13,2026-06-24
+PROD_000575,Cross-group 24/7 service-desk,Clothing,Clothing_Sub_4,Hensley-Ellison,627.15,472.78,2025-11-06
+PROD_000576,Switchable mobile solution,Sports,Sports_Sub_1,Armstrong Inc,291.16,416.25,2025-11-05
+PROD_000577,Customizable cohesive toolset,Books,Books_Sub_3,"Hess, Martin and Salinas",139.97,402.78,2025-10-29
+PROD_000578,Visionary fault-tolerant open system,Books,Books_Sub_3,Moore-Mahoney,996.29,209.18,2026-06-26
+PROD_000579,Cross-group client-server firmware,Books,Books_Sub_5,"Rivera, Garrett and Johns",40.42,78.6,2026-04-29
+PROD_000580,Fully-configurable empowering implementation,Clothing,Clothing_Sub_2,"Graham, Benton and Forbes",138.87,270.13,2026-04-01
+PROD_000581,Stand-alone discrete knowledge user,Beauty,Beauty_Sub_5,Wilson Inc,493.09,73.38,2026-06-27
+PROD_000582,De-engineered intermediate throughput,Sports,Sports_Sub_3,Mcgee-Pham,458.18,11.85,2026-05-12
+PROD_000583,Object-based system-worthy success,Books,Books_Sub_4,James-Rodriguez,714.71,90.22,2025-11-19
+PROD_000584,Reverse-engineered encompassing service-desk,Home & Garden,Home & Garden_Sub_1,Miller-King,974.47,396.7,2025-09-27
+PROD_000585,Universal encompassing analyzer,Electronics,Electronics_Sub_2,"Salazar, Fisher and Dixon",464.54,249.28,2026-06-21
+PROD_000586,Automated tertiary circuit,Books,Books_Sub_5,Davis PLC,257.14,47.17,2026-04-23
+PROD_000587,Operative regional project,Home & Garden,Home & Garden_Sub_1,Gray Group,646.64,145.9,2026-04-29
+PROD_000588,Advanced 4thgeneration implementation,Beauty,Beauty_Sub_5,Weaver and Sons,164.02,236.58,2026-01-19
+PROD_000589,Mandatory fault-tolerant parallelism,Sports,Sports_Sub_5,"Barajas, Sharp and Reynolds",834.22,209.64,2026-04-28
+PROD_000590,Re-engineered homogeneous standardization,Electronics,Electronics_Sub_4,"Thomas, Austin and Burns",144.76,250.83,2025-12-07
+PROD_000591,Seamless methodical benchmark,Books,Books_Sub_2,"Peters, Kelly and Ballard",317.33,73.11,2026-05-27
+PROD_000592,Persistent systemic concept,Clothing,Clothing_Sub_1,Obrien-Brown,921.53,124.72,2025-08-31
+PROD_000593,Visionary tertiary frame,Clothing,Clothing_Sub_1,Tucker-Gutierrez,49.57,144.42,2026-03-09
+PROD_000594,Multi-channeled bi-directional approach,Electronics,Electronics_Sub_5,Flores-Wise,765.7,145.81,2025-08-04
+PROD_000595,User-centric web-enabled migration,Beauty,Beauty_Sub_5,"Wright, Taylor and Williams",156.24,126.12,2025-12-29
+PROD_000596,Decentralized methodical throughput,Beauty,Beauty_Sub_2,Wilson and Sons,425.91,226.61,2026-04-11
+PROD_000597,Centralized exuding open system,Clothing,Clothing_Sub_3,Cook-Clark,840.64,372.48,2026-01-14
+PROD_000598,Innovative discrete Local Area Network,Clothing,Clothing_Sub_3,"Lutz, Brown and Stephens",594.26,184.49,2025-10-12
+PROD_000599,Up-sized real-time productivity,Home & Garden,Home & Garden_Sub_4,Cruz Inc,957.34,41.84,2026-02-25
+PROD_000600,Adaptive directional function,Sports,Sports_Sub_2,Gomez Inc,35.2,202.25,2025-08-02
+PROD_000601,Switchable transitional model,Electronics,Electronics_Sub_2,"Davis, Owens and Harrison",97.8,486.55,2026-02-16
+PROD_000602,Public-key optimal standardization,Books,Books_Sub_3,Mccormick-Johnston,292.58,496.86,2025-12-01
+PROD_000603,Versatile non-volatile circuit,Home & Garden,Home & Garden_Sub_2,Bates Group,622.77,238.55,2025-10-24
+PROD_000604,Automated asymmetric hierarchy,Beauty,Beauty_Sub_1,Reed LLC,53.03,218.01,2026-01-17
+PROD_000605,Versatile systematic task-force,Sports,Sports_Sub_2,"Thompson, Smith and Clark",319.18,216.63,2025-10-20
+PROD_000606,Reactive methodical extranet,Books,Books_Sub_1,Hoffman LLC,673.63,257.13,2025-07-11
+PROD_000607,Expanded multi-state parallelism,Electronics,Electronics_Sub_1,"Walsh, Blevins and Hansen",782.52,38.35,2026-04-07
+PROD_000608,Re-engineered demand-driven contingency,Sports,Sports_Sub_1,"Allen, Foster and Martinez",901.48,45.56,2025-10-22
+PROD_000609,Front-line non-volatile paradigm,Beauty,Beauty_Sub_1,Williams Inc,619.95,278.55,2026-06-28
+PROD_000610,Stand-alone contextually-based task-force,Home & Garden,Home & Garden_Sub_5,Matthews and Sons,270.23,359.08,2025-09-17
+PROD_000611,Fully-configurable global concept,Home & Garden,Home & Garden_Sub_1,Porter-Cain,762.67,347.03,2026-06-10
+PROD_000612,Face-to-face 4thgeneration support,Home & Garden,Home & Garden_Sub_2,Good-Nelson,941.74,354.13,2026-04-02
+PROD_000613,Multi-lateral foreground projection,Electronics,Electronics_Sub_3,Stein LLC,683.07,394.2,2025-12-01
+PROD_000614,Mandatory exuding function,Beauty,Beauty_Sub_2,"Harris, Morgan and Garza",945.08,478.71,2025-07-01
+PROD_000615,Synergistic context-sensitive ability,Sports,Sports_Sub_4,Webster-Martin,75.15,456.44,2026-04-28
+PROD_000616,Organized high-level array,Clothing,Clothing_Sub_2,Rose-Guzman,817.81,329.94,2025-10-28
+PROD_000617,Switchable grid-enabled moderator,Electronics,Electronics_Sub_5,Wood Ltd,629.74,164.72,2025-08-06
+PROD_000618,Devolved value-added toolset,Books,Books_Sub_2,"Sparks, Olson and Goodwin",36.24,397.2,2026-03-07
+PROD_000619,Triple-buffered solution-oriented groupware,Sports,Sports_Sub_4,"Larson, Raymond and Clark",401.12,362.81,2026-03-03
+PROD_000620,Cloned 24hour portal,Beauty,Beauty_Sub_4,"Kerr, Silva and Brown",881.92,243.05,2026-04-18
+PROD_000621,Triple-buffered 24hour open architecture,Beauty,Beauty_Sub_4,Evans-Jones,907.08,352.02,2025-09-02
+PROD_000622,Exclusive executive circuit,Electronics,Electronics_Sub_3,"Roth, Garner and Baldwin",639.4,288.52,2026-01-03
+PROD_000623,Versatile 4thgeneration infrastructure,Clothing,Clothing_Sub_5,"Fernandez, Landry and Hudson",262.43,133.58,2025-09-18
+PROD_000624,Reactive fresh-thinking website,Home & Garden,Home & Garden_Sub_3,Irwin-Reilly,654.05,123.27,2025-12-09
+PROD_000625,Fundamental next generation software,Clothing,Clothing_Sub_2,Thompson-Baxter,143.15,399.14,2026-02-09
+PROD_000626,Function-based methodical Graphical User Interface,Beauty,Beauty_Sub_4,Melendez-Peterson,79.86,265.06,2025-11-27
+PROD_000627,User-centric fresh-thinking data-warehouse,Books,Books_Sub_5,Hernandez-Turner,471.66,194.02,2025-12-31
+PROD_000628,Automated composite time-frame,Sports,Sports_Sub_3,Gardner Group,268.62,31.18,2025-08-30
+PROD_000629,Multi-lateral clear-thinking firmware,Sports,Sports_Sub_1,Schultz-Rodriguez,325.91,143.27,2025-07-28
+PROD_000630,Optional foreground application,Books,Books_Sub_3,Manning PLC,397.13,479.61,2025-12-14
+PROD_000631,Polarized intangible knowledge user,Electronics,Electronics_Sub_3,"Walker, Bryant and Garcia",686.48,88.77,2025-10-25
+PROD_000632,Assimilated solution-oriented infrastructure,Electronics,Electronics_Sub_5,"Rhodes, Carter and Evans",279.54,127.67,2025-07-19
+PROD_000633,Face-to-face motivating task-force,Sports,Sports_Sub_1,"Nolan, Fleming and Elliott",504.55,314.16,2026-02-04
+PROD_000634,Implemented analyzing forecast,Beauty,Beauty_Sub_5,Young Group,18.64,290.83,2025-11-27
+PROD_000635,Reverse-engineered needs-based capability,Clothing,Clothing_Sub_4,Daniel Group,981.84,334.01,2026-02-09
+PROD_000636,Down-sized upward-trending info-mediaries,Beauty,Beauty_Sub_3,Duncan-Reyes,559.71,158.73,2025-11-07
+PROD_000637,Seamless methodical info-mediaries,Books,Books_Sub_1,"Barron, Miller and Rosales",233.34,187.87,2025-07-29
+PROD_000638,Upgradable explicit encryption,Clothing,Clothing_Sub_2,"Wade, West and Harris",633.86,139.86,2025-10-09
+PROD_000639,Virtual empowering artificial intelligence,Books,Books_Sub_3,King Inc,196.62,126.77,2026-01-17
+PROD_000640,Open-source multi-tasking Graphic Interface,Sports,Sports_Sub_2,Bennett PLC,764.51,372.67,2026-03-19
+PROD_000641,Visionary context-sensitive task-force,Books,Books_Sub_4,"Douglas, Mason and Fischer",292.97,9.79,2026-03-09
+PROD_000642,Switchable object-oriented project,Beauty,Beauty_Sub_2,"Davila, Morgan and Taylor",906.05,151.33,2026-02-02
+PROD_000643,Profit-focused scalable analyzer,Electronics,Electronics_Sub_2,"Boyd, Jackson and Ryan",287.54,488.67,2025-07-08
+PROD_000644,Re-engineered 4thgeneration protocol,Clothing,Clothing_Sub_1,Larson-Jensen,602.41,378.44,2026-03-11
+PROD_000645,Persistent multimedia capacity,Beauty,Beauty_Sub_5,Sullivan-Patel,623.81,237.82,2026-01-14
+PROD_000646,Ergonomic human-resource architecture,Sports,Sports_Sub_3,Stanley Group,295.42,313.64,2025-09-13
+PROD_000647,Customizable actuating application,Books,Books_Sub_1,Young Group,801.03,401.09,2025-07-24
+PROD_000648,Networked client-driven challenge,Sports,Sports_Sub_2,"Johnson, Lloyd and King",36.21,146.48,2025-11-05
+PROD_000649,Distributed composite matrix,Clothing,Clothing_Sub_1,"Williams, Shaw and Blair",716.73,230.51,2026-06-06
+PROD_000650,Multi-tiered explicit system engine,Sports,Sports_Sub_4,Hinton Inc,749.75,267.32,2025-10-24
+PROD_000651,Distributed dynamic secured line,Beauty,Beauty_Sub_2,Leblanc-Valdez,600.89,299.09,2026-06-28
+PROD_000652,Synergized radical capacity,Clothing,Clothing_Sub_2,Barber and Sons,265.18,122.03,2025-12-25
+PROD_000653,Expanded zero-defect data-warehouse,Home & Garden,Home & Garden_Sub_4,Harrison PLC,25.86,105.81,2025-07-05
+PROD_000654,Compatible national intranet,Books,Books_Sub_1,Goodwin-Reynolds,865.02,342.97,2025-10-21
+PROD_000655,Devolved cohesive matrices,Beauty,Beauty_Sub_5,"Wyatt, Benjamin and Kerr",900.91,165.03,2025-10-16
+PROD_000656,Optimized incremental solution,Sports,Sports_Sub_2,"David, Rodriguez and Hall",517.12,290.76,2026-06-11
+PROD_000657,Extended systematic middleware,Books,Books_Sub_5,Coleman-Perry,618.77,396.69,2026-06-21
+PROD_000658,Grass-roots 4thgeneration ability,Beauty,Beauty_Sub_5,Lopez and Sons,546.95,441.05,2026-03-03
+PROD_000659,Cloned 24hour database,Sports,Sports_Sub_1,Castro-Blair,844.18,143.24,2026-05-16
+PROD_000660,Function-based disintermediate array,Books,Books_Sub_3,"Allen, Hunter and Gross",457.54,344.58,2026-06-05
+PROD_000661,Re-engineered radical algorithm,Electronics,Electronics_Sub_5,Smith-Fields,690.97,8.69,2026-02-25
+PROD_000662,Open-source incremental flexibility,Home & Garden,Home & Garden_Sub_2,"Ellison, Simmons and Johnson",573.74,294.35,2025-12-29
+PROD_000663,Inverse object-oriented database,Clothing,Clothing_Sub_3,Hernandez Group,839.56,380.36,2025-10-07
+PROD_000664,Cross-platform encompassing project,Electronics,Electronics_Sub_1,Clarke-Davis,30.99,44.21,2026-03-11
+PROD_000665,Synchronized regional forecast,Sports,Sports_Sub_2,"Johnson, Smith and Ward",64.31,103.39,2025-12-18
+PROD_000666,Managed content-based synergy,Electronics,Electronics_Sub_4,"Le, Nichols and Williams",262.86,27.4,2026-06-24
+PROD_000667,Polarized holistic leverage,Books,Books_Sub_5,Thomas Ltd,225.26,316.98,2025-07-09
+PROD_000668,Switchable zero administration open architecture,Electronics,Electronics_Sub_5,Black-Phillips,309.31,372.87,2025-10-27
+PROD_000669,De-engineered systemic synergy,Electronics,Electronics_Sub_2,Anderson-Mitchell,842.66,289.45,2026-03-19
+PROD_000670,Down-sized content-based hierarchy,Beauty,Beauty_Sub_1,Medina-Morris,692.46,312.23,2026-06-26
+PROD_000671,Open-architected exuding focus group,Home & Garden,Home & Garden_Sub_1,Ramsey LLC,978.16,443.02,2026-03-11
+PROD_000672,Persevering scalable instruction set,Books,Books_Sub_1,"Freeman, Anderson and Marsh",455.64,389.88,2026-02-27
+PROD_000673,Configurable 24/7 complexity,Electronics,Electronics_Sub_2,Herrera-Golden,217.55,50.53,2025-07-28
+PROD_000674,User-friendly methodical interface,Clothing,Clothing_Sub_1,Foster Group,913.26,190.22,2026-02-02
+PROD_000675,Vision-oriented didactic analyzer,Beauty,Beauty_Sub_5,Pollard-Payne,200.11,197.7,2025-09-20
+PROD_000676,Multi-channeled optimal infrastructure,Home & Garden,Home & Garden_Sub_2,"Glass, Burnett and Lynn",42.61,457.17,2026-03-09
+PROD_000677,Open-architected mission-critical throughput,Beauty,Beauty_Sub_5,"Braun, Herrera and Thompson",709.36,100.75,2025-08-31
+PROD_000678,Synergized dynamic extranet,Home & Garden,Home & Garden_Sub_2,Young LLC,342.82,494.28,2025-11-29
+PROD_000679,Robust responsive archive,Beauty,Beauty_Sub_2,"Sanchez, Boyd and White",752.43,122.47,2025-09-26
+PROD_000680,Visionary static knowledge user,Beauty,Beauty_Sub_3,"Bowers, Rasmussen and Jones",987.91,315.2,2025-09-29
+PROD_000681,Grass-roots exuding forecast,Clothing,Clothing_Sub_3,Hinton Group,573.89,217.57,2025-09-27
+PROD_000682,Grass-roots maximized functionalities,Beauty,Beauty_Sub_5,Rios-Aguilar,684.1,226.91,2025-09-08
+PROD_000683,Advanced dedicated encoding,Electronics,Electronics_Sub_2,Owens and Sons,392.99,43.86,2026-05-12
+PROD_000684,Multi-layered actuating toolset,Sports,Sports_Sub_5,Duncan-Santiago,496.23,52.64,2025-10-12
+PROD_000685,Enterprise-wide zero-defect support,Books,Books_Sub_3,"Barnett, Buckley and Paul",83.74,475.87,2026-04-15
+PROD_000686,Multi-channeled demand-driven function,Beauty,Beauty_Sub_4,Watts Inc,379.35,160.98,2026-03-02
+PROD_000687,De-engineered composite adapter,Home & Garden,Home & Garden_Sub_5,Sanchez-Scott,165.23,394.26,2025-08-21
+PROD_000688,Visionary encompassing complexity,Books,Books_Sub_4,"Ramos, Castillo and Miller",552.52,335.84,2025-09-21
+PROD_000689,Expanded dynamic database,Home & Garden,Home & Garden_Sub_1,Ross-Romero,196.75,274.9,2026-06-24
+PROD_000690,Secured logistical projection,Clothing,Clothing_Sub_2,Coleman LLC,691.23,459.38,2025-09-30
+PROD_000691,Managed static paradigm,Books,Books_Sub_1,Williams-Williams,331.83,216.65,2025-08-26
+PROD_000692,Exclusive value-added solution,Electronics,Electronics_Sub_1,"Shea, Hess and Macias",513.74,490.32,2025-07-10
+PROD_000693,Phased upward-trending adapter,Electronics,Electronics_Sub_2,Deleon-Clark,305.9,425.07,2026-06-05
+PROD_000694,Innovative mission-critical circuit,Beauty,Beauty_Sub_2,Yates LLC,656.71,357.1,2025-11-29
+PROD_000695,Exclusive tertiary architecture,Clothing,Clothing_Sub_4,Gibson-Russell,808.04,495.91,2026-05-05
+PROD_000696,Open-source full-range emulation,Electronics,Electronics_Sub_1,Romero PLC,664.48,394.88,2025-12-24
+PROD_000697,Visionary interactive implementation,Home & Garden,Home & Garden_Sub_3,Smith-Davis,107.1,135.75,2025-11-18
+PROD_000698,Adaptive mobile collaboration,Clothing,Clothing_Sub_1,Burton-Gray,60.6,290.97,2025-08-08
+PROD_000699,Ameliorated contextually-based customer loyalty,Beauty,Beauty_Sub_5,Mathews-Long,81.35,329.64,2025-11-16
+PROD_000700,User-friendly contextually-based intranet,Books,Books_Sub_2,"Jones, Calderon and Brown",194.08,311.28,2025-12-04
+PROD_000701,Mandatory logistical monitoring,Beauty,Beauty_Sub_2,"Parker, Rodriguez and Rivera",315.8,343.51,2026-02-24
+PROD_000702,Polarized system-worthy algorithm,Sports,Sports_Sub_2,Frost Inc,857.38,199.47,2026-03-03
+PROD_000703,User-centric bi-directional function,Clothing,Clothing_Sub_3,"Peters, Fitzgerald and Santiago",393.52,276.15,2025-11-13
+PROD_000704,Synergistic real-time hierarchy,Electronics,Electronics_Sub_1,Shah Inc,808.31,221.89,2026-06-22
+PROD_000705,Self-enabling scalable monitoring,Sports,Sports_Sub_4,Farmer-Parsons,305.07,123.59,2026-06-01
+PROD_000706,Innovative client-driven superstructure,Electronics,Electronics_Sub_2,Owens LLC,181.94,416.14,2026-03-25
+PROD_000707,Front-line 4thgeneration solution,Books,Books_Sub_5,Dodson-King,103.72,18.2,2026-05-04
+PROD_000708,Distributed 4thgeneration hub,Home & Garden,Home & Garden_Sub_4,Page-King,969.11,256.69,2025-11-05
+PROD_000709,Realigned client-server concept,Electronics,Electronics_Sub_5,Nicholson-Rodriguez,205.87,396.04,2026-06-20
+PROD_000710,Automated intangible benchmark,Clothing,Clothing_Sub_5,Burke-Peters,838.43,212.06,2025-08-05
+PROD_000711,Monitored optimizing complexity,Electronics,Electronics_Sub_3,Rose and Sons,880.06,182.98,2025-08-29
+PROD_000712,Re-contextualized clear-thinking moratorium,Books,Books_Sub_2,"Farley, Greene and Martin",352.31,288.54,2026-02-10
+PROD_000713,Triple-buffered full-range instruction set,Books,Books_Sub_4,Wright-Robertson,80.85,234.6,2026-05-07
+PROD_000714,Digitized static hub,Books,Books_Sub_5,"Garcia, Parker and Rodriguez",400.63,100.11,2025-08-20
+PROD_000715,Persistent responsive open architecture,Books,Books_Sub_4,"Coleman, Ortiz and Carroll",788.21,251.68,2026-02-24
+PROD_000716,Cloned reciprocal workforce,Beauty,Beauty_Sub_4,Stevens-Ortega,976.27,483.62,2025-12-09
+PROD_000717,Mandatory reciprocal collaboration,Sports,Sports_Sub_1,Larson and Sons,344.87,487.93,2026-03-26
+PROD_000718,Automated bandwidth-monitored hub,Books,Books_Sub_1,Ayala Inc,724.09,432.78,2026-01-29
+PROD_000719,Profit-focused 6thgeneration time-frame,Books,Books_Sub_3,"Fuller, Ortiz and Ward",425.52,218.35,2025-11-05
+PROD_000720,Grass-roots cohesive protocol,Sports,Sports_Sub_1,Wyatt Ltd,308.67,393.03,2026-04-13
+PROD_000721,Optimized dynamic array,Electronics,Electronics_Sub_4,Villegas and Sons,437.07,134.85,2025-10-04
+PROD_000722,Balanced composite core,Clothing,Clothing_Sub_5,Roman Ltd,579.34,182.85,2025-07-16
+PROD_000723,Open-source static infrastructure,Books,Books_Sub_5,Miller-White,369.53,318.78,2026-04-20
+PROD_000724,Progressive scalable synergy,Electronics,Electronics_Sub_4,"Collins, Compton and Ortega",129.85,225.29,2025-07-10
+PROD_000725,Multi-lateral non-volatile utilization,Books,Books_Sub_4,"Rodriguez, Hall and Delgado",12.68,290.71,2026-04-03
+PROD_000726,Down-sized even-keeled protocol,Sports,Sports_Sub_4,Bradshaw and Sons,226.38,318.1,2025-08-04
+PROD_000727,Distributed even-keeled throughput,Beauty,Beauty_Sub_2,Gregory Group,972.47,436.64,2025-11-29
+PROD_000728,Configurable intangible software,Electronics,Electronics_Sub_2,Miller LLC,274.57,131.85,2026-01-11
+PROD_000729,Team-oriented well-modulated help-desk,Books,Books_Sub_4,Black-Cobb,809.97,338.03,2025-09-21
+PROD_000730,Front-line even-keeled middleware,Beauty,Beauty_Sub_3,Taylor and Sons,912.36,183.16,2026-06-02
+PROD_000731,Intuitive regional function,Electronics,Electronics_Sub_5,"Wagner, Flores and Figueroa",379.06,412.45,2025-12-21
+PROD_000732,Proactive upward-trending frame,Home & Garden,Home & Garden_Sub_4,Casey and Sons,449.3,382.46,2026-06-24
+PROD_000733,Robust optimal system engine,Books,Books_Sub_3,Roberts-Garner,825.53,96.18,2026-01-18
+PROD_000734,Inverse object-oriented software,Books,Books_Sub_5,Hernandez-Wright,767.16,319.07,2026-04-11
+PROD_000735,Seamless composite collaboration,Beauty,Beauty_Sub_4,Bowen and Sons,869.09,67.5,2025-10-12
+PROD_000736,Profound disintermediate time-frame,Beauty,Beauty_Sub_3,"Lopez, Smith and Cook",896.96,255.62,2025-09-14
+PROD_000737,Versatile foreground flexibility,Beauty,Beauty_Sub_1,Mclaughlin-Erickson,121.97,137.52,2026-06-12
+PROD_000738,Enterprise-wide holistic complexity,Clothing,Clothing_Sub_1,"Williams, Moore and Miller",390.99,393.56,2026-03-31
+PROD_000739,Digitized full-range product,Clothing,Clothing_Sub_4,"Gray, Ortiz and Bowman",396.29,383.96,2026-03-29
+PROD_000740,Ergonomic heuristic adapter,Home & Garden,Home & Garden_Sub_1,"Davis, Holt and Craig",759.76,40.44,2026-06-30
+PROD_000741,Front-line scalable definition,Electronics,Electronics_Sub_4,Riley Group,769.8,24.68,2026-04-19
+PROD_000742,Stand-alone encompassing migration,Clothing,Clothing_Sub_4,Daniels Ltd,408.45,157.13,2025-08-12
+PROD_000743,Universal 6thgeneration portal,Clothing,Clothing_Sub_4,"Reyes, Dawson and Pope",830.14,354.73,2026-03-31
+PROD_000744,Organized even-keeled service-desk,Clothing,Clothing_Sub_3,Clark Inc,451.95,207.44,2026-02-06
+PROD_000745,Persistent stable portal,Home & Garden,Home & Garden_Sub_5,"Cameron, Garcia and Mcintosh",18.8,477.91,2025-08-25
+PROD_000746,Reactive bottom-line architecture,Electronics,Electronics_Sub_2,Rivers-Dawson,302.17,342.82,2025-12-13
+PROD_000747,Integrated 24hour hierarchy,Books,Books_Sub_5,Chavez Inc,249.77,439.22,2025-11-30
+PROD_000748,Upgradable empowering superstructure,Beauty,Beauty_Sub_2,Compton PLC,882.88,181.91,2025-10-23
+PROD_000749,Decentralized coherent algorithm,Sports,Sports_Sub_2,Brandt-Bailey,293.99,261.55,2026-05-22
+PROD_000750,Secured modular capability,Sports,Sports_Sub_5,Black-Johnson,425.81,240.2,2025-07-11
+PROD_000751,Public-key global middleware,Home & Garden,Home & Garden_Sub_4,"Martinez, Rhodes and Simmons",128.4,247.19,2026-05-17
+PROD_000752,Multi-lateral disintermediate capability,Home & Garden,Home & Garden_Sub_2,Mccormick PLC,763.3,57.4,2025-10-28
+PROD_000753,Ergonomic static initiative,Electronics,Electronics_Sub_1,"Stevens, Cooper and Espinoza",529.19,98.57,2025-11-18
+PROD_000754,Networked object-oriented emulation,Sports,Sports_Sub_5,Bruce PLC,661.8,227.79,2025-07-27
+PROD_000755,Virtual zero tolerance instruction set,Home & Garden,Home & Garden_Sub_5,Williamson Inc,789.53,433.24,2026-01-05
+PROD_000756,Ameliorated discrete productivity,Books,Books_Sub_1,Welch PLC,991.19,321.04,2025-09-06
+PROD_000757,Realigned static forecast,Home & Garden,Home & Garden_Sub_2,Ortiz-Rush,18.25,332.22,2025-10-23
+PROD_000758,Total stable algorithm,Clothing,Clothing_Sub_3,Johnson Group,135.69,493.69,2025-10-15
+PROD_000759,Quality-focused hybrid attitude,Electronics,Electronics_Sub_3,Watson PLC,374.85,385.6,2026-02-02
+PROD_000760,Synchronized systemic application,Books,Books_Sub_5,Young Ltd,412.22,486.61,2025-11-19
+PROD_000761,Face-to-face systemic throughput,Books,Books_Sub_5,"Cisneros, Simmons and Cortez",109.97,38.86,2025-09-16
+PROD_000762,Optimized didactic productivity,Electronics,Electronics_Sub_1,Leonard-Nguyen,279.15,415.69,2025-12-03
+PROD_000763,Profound systemic contingency,Beauty,Beauty_Sub_3,Silva-Garza,536.66,445.22,2026-05-21
+PROD_000764,Quality-focused national interface,Sports,Sports_Sub_3,"Carroll, Lopez and Miller",384.69,220.98,2025-09-09
+PROD_000765,Stand-alone dedicated capacity,Beauty,Beauty_Sub_5,Morgan-Steele,340.9,472.73,2025-11-19
+PROD_000766,Down-sized optimizing database,Beauty,Beauty_Sub_4,"Lopez, Thomas and Sexton",922.52,43.11,2025-09-05
+PROD_000767,Progressive grid-enabled process improvement,Electronics,Electronics_Sub_1,Black-Walker,625.7,318.79,2026-06-30
+PROD_000768,Open-architected dedicated website,Electronics,Electronics_Sub_3,Williams Inc,180.04,394.02,2026-01-27
+PROD_000769,Organized stable success,Books,Books_Sub_3,Snyder Ltd,40.56,229.1,2026-06-28
+PROD_000770,Object-based system-worthy circuit,Beauty,Beauty_Sub_3,"Hernandez, Buchanan and Martin",30.37,464.54,2025-09-17
+PROD_000771,Enhanced optimal adapter,Electronics,Electronics_Sub_1,Moore LLC,923.56,276.97,2025-08-22
+PROD_000772,Persevering mobile pricing structure,Books,Books_Sub_4,Daniel Inc,248.38,189.5,2025-11-12
+PROD_000773,Balanced regional matrices,Home & Garden,Home & Garden_Sub_5,Sanchez-Diaz,502.29,88.03,2026-03-05
+PROD_000774,Mandatory maximized model,Clothing,Clothing_Sub_3,"Brown, Frey and Evans",681.65,271.61,2026-03-24
+PROD_000775,Versatile 4thgeneration ability,Clothing,Clothing_Sub_3,"Molina, Barnes and Weiss",100.33,383.56,2025-12-24
+PROD_000776,Cloned bifurcated productivity,Clothing,Clothing_Sub_1,Smith Ltd,947.64,37.27,2025-09-21
+PROD_000777,Enhanced directional support,Clothing,Clothing_Sub_5,Williamson Inc,402.72,322.16,2026-04-02
+PROD_000778,Visionary analyzing moratorium,Beauty,Beauty_Sub_3,Bernard-Page,480.18,339.19,2025-10-29
+PROD_000779,Public-key optimizing product,Books,Books_Sub_1,Williams-Lopez,374.14,203.51,2026-05-23
+PROD_000780,Advanced fresh-thinking standardization,Sports,Sports_Sub_3,Brown-Griffin,955.7,355.68,2026-04-27
+PROD_000781,Operative local system engine,Sports,Sports_Sub_5,Cardenas Ltd,808.24,446.04,2025-10-31
+PROD_000782,Networked tangible secured line,Clothing,Clothing_Sub_5,Garrett PLC,840.46,466.52,2025-07-03
+PROD_000783,Optimized reciprocal time-frame,Books,Books_Sub_4,King-Li,194.51,90.73,2026-03-14
+PROD_000784,Face-to-face incremental extranet,Home & Garden,Home & Garden_Sub_3,Sanchez-Chandler,422.44,376.05,2025-11-26
+PROD_000785,Multi-lateral impactful definition,Electronics,Electronics_Sub_2,Lopez-West,370.59,207.24,2026-02-09
+PROD_000786,Configurable fresh-thinking neural-net,Home & Garden,Home & Garden_Sub_4,Whitaker-Richardson,99.6,72.3,2026-06-28
+PROD_000787,Open-source zero-defect protocol,Books,Books_Sub_2,"Green, Rodriguez and Williams",305.05,477.03,2026-01-13
+PROD_000788,Customizable composite concept,Home & Garden,Home & Garden_Sub_5,Moon LLC,308.2,10.76,2025-11-13
+PROD_000789,Implemented upward-trending algorithm,Clothing,Clothing_Sub_3,"Moore, Young and House",918.69,433.85,2026-05-27
+PROD_000790,Reverse-engineered national strategy,Home & Garden,Home & Garden_Sub_2,Johnson LLC,289.23,409.22,2025-11-06
+PROD_000791,Reverse-engineered 24hour methodology,Electronics,Electronics_Sub_5,Jackson-Kirby,636.44,383.86,2025-11-28
+PROD_000792,Reverse-engineered tangible instruction set,Beauty,Beauty_Sub_3,Cortez-Moore,753.24,429.73,2026-05-06
+PROD_000793,Adaptive bandwidth-monitored product,Electronics,Electronics_Sub_1,Sandoval Group,916.45,459.81,2026-02-17
+PROD_000794,Centralized coherent project,Beauty,Beauty_Sub_1,Holland and Sons,343.92,115.99,2026-02-20
+PROD_000795,Extended interactive array,Beauty,Beauty_Sub_2,Pierce-Kelly,226.78,183.17,2026-01-10
+PROD_000796,Team-oriented encompassing structure,Electronics,Electronics_Sub_4,"Conner, Gordon and Erickson",76.45,186.53,2025-07-22
+PROD_000797,Streamlined transitional pricing structure,Electronics,Electronics_Sub_5,Fernandez-Becker,832.67,204.19,2026-05-21
+PROD_000798,Synergistic exuding parallelism,Sports,Sports_Sub_2,Martinez Ltd,638.47,45.06,2025-08-17
+PROD_000799,Stand-alone maximized neural-net,Books,Books_Sub_2,"Pierce, Hess and Munoz",304.78,165.5,2025-10-23
+PROD_000800,Cloned high-level project,Clothing,Clothing_Sub_2,"Jones, Baxter and Molina",525.33,496.62,2025-07-26
+PROD_000801,Self-enabling solution-oriented utilization,Beauty,Beauty_Sub_5,"Evans, Santiago and Bell",114.18,477.84,2026-04-25
+PROD_000802,Synchronized bottom-line structure,Clothing,Clothing_Sub_2,Munoz and Sons,812.71,202.78,2026-05-26
+PROD_000803,Vision-oriented bifurcated throughput,Clothing,Clothing_Sub_3,Johnson PLC,266.01,283.5,2025-12-26
+PROD_000804,Future-proofed impactful process improvement,Electronics,Electronics_Sub_1,Johnson Ltd,63.68,237.8,2026-05-19
+PROD_000805,Re-engineered methodical knowledge user,Beauty,Beauty_Sub_2,"Jones, Reid and Serrano",287.4,107.47,2025-09-01
+PROD_000806,Progressive leadingedge synergy,Beauty,Beauty_Sub_4,"Alvarez, Johnson and Goodman",297.65,414.61,2026-06-01
+PROD_000807,Integrated tertiary adapter,Electronics,Electronics_Sub_3,Turner Inc,762.08,176.91,2025-08-24
+PROD_000808,Re-contextualized even-keeled superstructure,Sports,Sports_Sub_3,Gonzalez-Diaz,477.63,268.35,2025-10-08
+PROD_000809,Secured bifurcated capacity,Electronics,Electronics_Sub_5,Anthony and Sons,73.85,290.54,2025-07-08
+PROD_000810,Automated human-resource Graphical User Interface,Home & Garden,Home & Garden_Sub_1,Jones-Parsons,867.9,411.18,2026-04-22
+PROD_000811,Re-contextualized scalable frame,Sports,Sports_Sub_3,White-Haynes,350.39,193.76,2025-10-13
+PROD_000812,Open-source 6thgeneration task-force,Sports,Sports_Sub_3,Butler LLC,78.65,165.69,2026-05-28
+PROD_000813,Inverse demand-driven emulation,Clothing,Clothing_Sub_5,Newman-Ford,112.87,43.62,2026-02-24
+PROD_000814,Organized zero tolerance installation,Sports,Sports_Sub_5,"Black, Mcintosh and Thornton",537.06,98.03,2026-04-09
+PROD_000815,Organized analyzing application,Sports,Sports_Sub_3,Frederick Ltd,110.93,337.48,2026-01-18
+PROD_000816,De-engineered methodical flexibility,Books,Books_Sub_5,"Olsen, Smith and Thomas",465.39,494.12,2025-11-15
+PROD_000817,Profound static flexibility,Beauty,Beauty_Sub_5,Madden and Sons,263.47,470.4,2025-11-13
+PROD_000818,Profit-focused intermediate challenge,Beauty,Beauty_Sub_1,"Smith, Hernandez and Carlson",321.25,406.87,2026-02-10
+PROD_000819,Phased zero administration installation,Beauty,Beauty_Sub_1,"Manning, Gonzales and Ramsey",88.18,319.68,2026-02-02
+PROD_000820,Extended web-enabled concept,Clothing,Clothing_Sub_4,Gutierrez-Marquez,563.19,445.95,2026-01-21
+PROD_000821,Exclusive empowering initiative,Home & Garden,Home & Garden_Sub_1,"Taylor, Miller and Taylor",962.6,5.35,2026-02-01
+PROD_000822,Expanded web-enabled instruction set,Electronics,Electronics_Sub_1,Zimmerman-Smith,209.97,97.89,2025-12-02
+PROD_000823,Compatible fault-tolerant interface,Books,Books_Sub_3,Miller Inc,883.33,443.82,2025-10-31
+PROD_000824,Innovative coherent leverage,Clothing,Clothing_Sub_4,Bradshaw LLC,987.88,20.56,2026-06-29
+PROD_000825,Streamlined coherent encoding,Beauty,Beauty_Sub_5,Rivera-Martinez,969.07,74.14,2026-03-24
+PROD_000826,Face-to-face stable conglomeration,Sports,Sports_Sub_3,Davis-White,573.97,199.59,2026-06-29
+PROD_000827,Advanced foreground task-force,Electronics,Electronics_Sub_2,"Mckinney, Summers and Simmons",544.28,19.2,2026-05-23
+PROD_000828,Inverse mission-critical framework,Books,Books_Sub_3,"Liu, Flores and Graham",841.99,232.35,2026-05-28
+PROD_000829,Pre-emptive client-server collaboration,Books,Books_Sub_1,Hughes Inc,378.33,470.38,2025-07-27
+PROD_000830,Re-contextualized zero tolerance parallelism,Beauty,Beauty_Sub_4,Thompson PLC,680.3,314.87,2025-08-10
+PROD_000831,Versatile executive flexibility,Clothing,Clothing_Sub_4,Nguyen-Patel,969.73,92.87,2026-06-05
+PROD_000832,Multi-layered background neural-net,Clothing,Clothing_Sub_5,"Phillips, Miller and Velez",819.92,77.35,2025-10-23
+PROD_000833,Visionary user-facing leverage,Electronics,Electronics_Sub_5,Hardy LLC,825.61,380.47,2025-08-04
+PROD_000834,Stand-alone disintermediate projection,Electronics,Electronics_Sub_1,Williams Inc,263.38,121.47,2026-01-19
+PROD_000835,Profit-focused global software,Home & Garden,Home & Garden_Sub_5,Barrett-Nguyen,289.12,340.79,2026-05-07
+PROD_000836,Fundamental multi-state standardization,Beauty,Beauty_Sub_4,Hubbard-Townsend,948.58,111.95,2026-04-19
+PROD_000837,Synergized empowering contingency,Books,Books_Sub_2,"Graves, Taylor and Espinoza",737.43,169.05,2025-09-02
+PROD_000838,Synergized explicit circuit,Home & Garden,Home & Garden_Sub_3,"Marsh, Lynn and Walker",362.42,211.81,2025-11-14
+PROD_000839,Implemented interactive emulation,Electronics,Electronics_Sub_2,"Morgan, Rodriguez and Hernandez",831.21,247.72,2025-09-11
+PROD_000840,Team-oriented upward-trending circuit,Sports,Sports_Sub_4,King LLC,539.16,163.3,2026-04-06
+PROD_000841,Reverse-engineered reciprocal info-mediaries,Clothing,Clothing_Sub_1,Stanley and Sons,336.36,374.95,2025-12-27
+PROD_000842,Up-sized composite matrices,Sports,Sports_Sub_3,"Miller, Rios and Hebert",819.48,486.55,2026-06-17
+PROD_000843,Polarized content-based software,Electronics,Electronics_Sub_5,Flores-Day,276.98,270.04,2025-08-08
+PROD_000844,Balanced even-keeled adapter,Sports,Sports_Sub_5,"Zamora, Scott and Edwards",163.48,193.04,2025-12-28
+PROD_000845,Diverse user-facing attitude,Books,Books_Sub_5,"Valdez, Scott and Thompson",816.61,141.07,2026-02-06
+PROD_000846,User-centric hybrid standardization,Clothing,Clothing_Sub_3,Meyers-Avila,554.5,342.24,2026-06-08
+PROD_000847,Programmable mission-critical concept,Beauty,Beauty_Sub_4,Brown-Murray,507.43,159.99,2025-10-08
+PROD_000848,Exclusive foreground migration,Electronics,Electronics_Sub_3,Tran Group,150.51,433.05,2025-08-21
+PROD_000849,Persevering impactful architecture,Books,Books_Sub_1,Owens-White,461.26,26.2,2025-07-01
+PROD_000850,Configurable interactive middleware,Electronics,Electronics_Sub_1,Tate-Neal,28.24,127.81,2025-07-30
+PROD_000851,Multi-layered grid-enabled monitoring,Books,Books_Sub_5,Bailey-Shaffer,140.82,386.09,2025-12-10
+PROD_000852,Down-sized motivating Internet solution,Electronics,Electronics_Sub_3,Nichols LLC,918.66,247.12,2026-05-16
+PROD_000853,User-centric dedicated groupware,Electronics,Electronics_Sub_1,Ware-Wilson,469.28,140.4,2025-10-04
+PROD_000854,Distributed composite monitoring,Clothing,Clothing_Sub_5,Bates-Ingram,944.19,494.1,2026-02-05
+PROD_000855,Multi-layered 5thgeneration structure,Electronics,Electronics_Sub_5,"Chavez, Smith and Kane",275.07,350.65,2026-03-16
+PROD_000856,Seamless client-server framework,Home & Garden,Home & Garden_Sub_3,Lawrence-Hughes,296.13,416.01,2025-08-29
+PROD_000857,Digitized directional frame,Sports,Sports_Sub_3,"Carey, Smith and Stewart",78.72,154.98,2026-02-07
+PROD_000858,Versatile leadingedge approach,Beauty,Beauty_Sub_1,"Warner, Pitts and Campbell",652.68,292.09,2025-08-12
+PROD_000859,Extended 24/7 infrastructure,Electronics,Electronics_Sub_4,Bush-Allen,451.74,173.12,2026-05-30
+PROD_000860,Self-enabling actuating strategy,Clothing,Clothing_Sub_1,Watson PLC,901.95,403.93,2025-08-19
+PROD_000861,Pre-emptive holistic collaboration,Electronics,Electronics_Sub_2,Bernard and Sons,371.38,267.12,2026-04-23
+PROD_000862,Robust 24hour productivity,Clothing,Clothing_Sub_1,Ewing-Peck,331.56,235.77,2026-03-11
+PROD_000863,Reverse-engineered zero administration functionalities,Sports,Sports_Sub_2,"Walsh, Patel and Gonzalez",504.9,210.91,2025-07-09
+PROD_000864,Secured disintermediate policy,Electronics,Electronics_Sub_2,Williams Inc,273.82,112.54,2026-02-20
+PROD_000865,Proactive explicit groupware,Sports,Sports_Sub_2,Keith-George,199.75,60.51,2025-09-27
+PROD_000866,Extended homogeneous matrix,Electronics,Electronics_Sub_4,Murphy PLC,387.07,131.42,2025-08-12
+PROD_000867,Distributed multi-state open system,Home & Garden,Home & Garden_Sub_1,Cherry Ltd,82.12,368.12,2025-08-13
+PROD_000868,Cross-platform mission-critical ability,Home & Garden,Home & Garden_Sub_2,Green Group,867.88,216.99,2025-07-13
+PROD_000869,Virtual zero administration help-desk,Books,Books_Sub_5,"Long, Dunn and Gonzalez",932.65,239.64,2025-07-30
+PROD_000870,Public-key object-oriented model,Home & Garden,Home & Garden_Sub_3,Lane-Mercer,527.92,321.29,2026-01-03
+PROD_000871,Seamless client-driven migration,Electronics,Electronics_Sub_1,Arias-Mercado,897.76,495.29,2025-10-08
+PROD_000872,Synergistic hybrid encoding,Home & Garden,Home & Garden_Sub_2,"Watson, Collins and Brown",99.24,134.88,2026-01-01
+PROD_000873,Cross-platform discrete framework,Books,Books_Sub_2,"Garcia, Briggs and King",483.52,426.83,2025-11-06
+PROD_000874,Balanced systemic knowledgebase,Home & Garden,Home & Garden_Sub_4,"Meyer, Garrett and Rice",261.46,217.35,2026-04-05
+PROD_000875,Total asynchronous encryption,Books,Books_Sub_1,Park-Jones,32.77,295.89,2026-03-18
+PROD_000876,Optional web-enabled archive,Electronics,Electronics_Sub_1,"Sutton, Allen and Taylor",424.41,431.95,2026-04-26
+PROD_000877,Operative asynchronous policy,Home & Garden,Home & Garden_Sub_4,Carroll-Gordon,98.62,177.79,2026-05-27
+PROD_000878,Fundamental national array,Sports,Sports_Sub_1,Wang-Erickson,568.41,369.75,2026-01-07
+PROD_000879,Intuitive mission-critical definition,Clothing,Clothing_Sub_4,Hanson-Williams,241.64,218.58,2025-10-15
+PROD_000880,Reduced systematic definition,Beauty,Beauty_Sub_4,Wang-Hansen,595.33,206.62,2026-06-06
+PROD_000881,Optional 5thgeneration matrix,Books,Books_Sub_5,Ho-Pacheco,105.86,491.51,2025-10-19
+PROD_000882,Fully-configurable exuding hierarchy,Clothing,Clothing_Sub_1,Sullivan and Sons,471.94,108.13,2025-07-07
+PROD_000883,Stand-alone 24/7 archive,Beauty,Beauty_Sub_4,"Beltran, Bryant and Bryant",320.68,396.06,2025-07-22
+PROD_000884,Centralized next generation conglomeration,Sports,Sports_Sub_5,Frazier-Hernandez,327.57,14.83,2026-01-21
+PROD_000885,Organic 4thgeneration alliance,Electronics,Electronics_Sub_5,"Bryant, Hawkins and Brown",754.65,157.69,2025-11-11
+PROD_000886,Compatible mobile structure,Books,Books_Sub_5,Hawkins-Nichols,419.71,488.15,2026-04-22
+PROD_000887,Realigned coherent approach,Electronics,Electronics_Sub_1,"Pierce, Carter and Mullen",682.02,170.32,2025-07-20
+PROD_000888,Polarized mission-critical moratorium,Books,Books_Sub_4,Davis Ltd,277.35,422.46,2026-06-21
+PROD_000889,Re-engineered responsive neural-net,Books,Books_Sub_4,Mendoza Group,731.8,30.68,2026-05-21
+PROD_000890,Devolved didactic parallelism,Clothing,Clothing_Sub_5,Freeman-Jones,156.46,490.78,2025-07-03
+PROD_000891,Organized fault-tolerant infrastructure,Clothing,Clothing_Sub_3,Ramos LLC,621.62,311.16,2026-04-15
+PROD_000892,Optional systematic migration,Clothing,Clothing_Sub_2,Lawson Ltd,336.85,134.61,2025-11-06
+PROD_000893,Advanced responsive software,Beauty,Beauty_Sub_2,Velazquez-Lee,850.12,174.45,2025-07-12
+PROD_000894,Visionary human-resource focus group,Electronics,Electronics_Sub_5,Garcia Ltd,871.09,27.96,2025-09-21
+PROD_000895,Polarized responsive access,Electronics,Electronics_Sub_3,Walker Group,844.21,277.69,2025-11-02
+PROD_000896,Sharable asynchronous projection,Electronics,Electronics_Sub_1,Booker-Hardin,147.04,427.19,2025-12-27
+PROD_000897,Virtual full-range implementation,Books,Books_Sub_1,"Keller, Brooks and Garcia",988.37,246.76,2026-03-07
+PROD_000898,Face-to-face dedicated hardware,Clothing,Clothing_Sub_4,"Meza, Cowan and Benson",868.04,349.65,2026-04-19
+PROD_000899,Persevering clear-thinking help-desk,Electronics,Electronics_Sub_5,Jones-Lopez,699.81,227.0,2026-01-27
+PROD_000900,Optimized zero-defect access,Clothing,Clothing_Sub_4,Matthews Group,786.35,360.86,2026-01-07
+PROD_000901,Proactive analyzing conglomeration,Home & Garden,Home & Garden_Sub_5,Lewis PLC,319.12,361.58,2025-07-25
+PROD_000902,Fully-configurable 4thgeneration archive,Beauty,Beauty_Sub_4,Jordan-Duarte,382.22,140.41,2026-01-08
+PROD_000903,Persistent next generation algorithm,Beauty,Beauty_Sub_1,"Taylor, Weeks and Nicholson",457.17,363.31,2025-07-26
+PROD_000904,Polarized mobile extranet,Home & Garden,Home & Garden_Sub_3,"Roth, Hill and Turner",13.17,137.01,2025-09-12
+PROD_000905,Assimilated discrete info-mediaries,Sports,Sports_Sub_4,Flores PLC,691.68,27.18,2025-11-28
+PROD_000906,Assimilated fresh-thinking budgetary management,Beauty,Beauty_Sub_5,Brady-Perry,658.05,445.71,2025-12-05
+PROD_000907,Seamless encompassing installation,Sports,Sports_Sub_1,Williams Group,270.76,438.92,2025-10-05
+PROD_000908,Focused hybrid portal,Electronics,Electronics_Sub_2,Nguyen-Hanson,633.87,287.24,2025-11-03
+PROD_000909,Persevering asymmetric complexity,Clothing,Clothing_Sub_1,Zimmerman-Friedman,788.23,446.21,2025-11-21
+PROD_000910,Implemented 6thgeneration firmware,Beauty,Beauty_Sub_4,Nash Ltd,942.98,293.49,2026-04-07
+PROD_000911,Virtual modular paradigm,Home & Garden,Home & Garden_Sub_1,Smith Group,608.53,19.48,2025-08-08
+PROD_000912,Customizable local task-force,Sports,Sports_Sub_4,"Davis, Kent and Ortiz",201.09,88.42,2026-02-14
+PROD_000913,Implemented holistic circuit,Clothing,Clothing_Sub_4,Bradford-Jackson,152.89,378.63,2025-07-25
+PROD_000914,Virtual didactic firmware,Beauty,Beauty_Sub_5,Lambert Inc,77.26,215.37,2026-06-20
+PROD_000915,Exclusive value-added functionalities,Books,Books_Sub_1,Alexander Ltd,61.73,156.79,2026-03-05
+PROD_000916,Pre-emptive impactful model,Electronics,Electronics_Sub_3,Ellison PLC,27.93,444.29,2025-11-15
+PROD_000917,Function-based 5thgeneration leverage,Books,Books_Sub_3,Rosales PLC,271.14,69.17,2026-03-07
+PROD_000918,Reactive bi-directional budgetary management,Books,Books_Sub_4,"Fleming, Torres and Howe",683.92,124.21,2026-06-30
+PROD_000919,Persistent local approach,Books,Books_Sub_1,Smith-Hartman,130.46,481.2,2025-07-26
+PROD_000920,Triple-buffered multi-tasking moratorium,Electronics,Electronics_Sub_4,Lawrence-Thornton,311.18,241.7,2025-07-05
+PROD_000921,Operative multimedia success,Home & Garden,Home & Garden_Sub_5,Owens LLC,28.32,391.91,2026-01-30
+PROD_000922,Organic 6thgeneration archive,Sports,Sports_Sub_5,Williamson Ltd,837.25,177.68,2025-11-19
+PROD_000923,Distributed methodical conglomeration,Beauty,Beauty_Sub_4,Diaz LLC,163.91,428.96,2025-12-31
+PROD_000924,Extended clear-thinking analyzer,Electronics,Electronics_Sub_5,Barr LLC,998.99,162.28,2025-08-12
+PROD_000925,Automated multi-tasking info-mediaries,Sports,Sports_Sub_3,Pierce-Ramos,567.68,480.81,2026-02-19
+PROD_000926,Switchable impactful toolset,Clothing,Clothing_Sub_3,"Hutchinson, Nichols and Phillips",526.86,465.49,2026-04-02
+PROD_000927,Integrated background groupware,Sports,Sports_Sub_4,Wong Group,417.03,108.56,2025-12-27
+PROD_000928,Stand-alone user-facing algorithm,Sports,Sports_Sub_4,Garcia-Hall,527.41,163.99,2026-01-30
+PROD_000929,Sharable well-modulated collaboration,Beauty,Beauty_Sub_2,"Bowen, Ruiz and Oconnell",44.44,271.93,2025-12-20
+PROD_000930,Customer-focused empowering help-desk,Books,Books_Sub_1,Henry-Ford,515.49,194.91,2026-04-05
+PROD_000931,Re-engineered bi-directional groupware,Sports,Sports_Sub_3,"Miller, Hunter and Burton",43.77,75.84,2026-01-10
+PROD_000932,Proactive fault-tolerant productivity,Sports,Sports_Sub_1,Rivera-Goodwin,113.78,167.88,2026-01-20
+PROD_000933,Configurable zero administration capability,Home & Garden,Home & Garden_Sub_1,Palmer PLC,211.31,329.44,2026-01-25
+PROD_000934,Focused modular application,Books,Books_Sub_5,Maynard-Foley,906.01,367.97,2025-08-03
+PROD_000935,Virtual context-sensitive concept,Beauty,Beauty_Sub_2,West-Williams,803.36,43.1,2026-02-21
+PROD_000936,User-friendly high-level adapter,Sports,Sports_Sub_1,"Graham, Stone and Callahan",524.42,113.14,2026-06-06
+PROD_000937,Focused mission-critical contingency,Clothing,Clothing_Sub_1,Hicks PLC,868.64,239.19,2026-01-08
+PROD_000938,Inverse multi-tasking complexity,Clothing,Clothing_Sub_4,Lyons-Braun,571.19,324.21,2026-06-17
+PROD_000939,De-engineered multi-tasking ability,Books,Books_Sub_2,Campbell LLC,377.37,95.74,2026-03-06
+PROD_000940,Decentralized human-resource pricing structure,Books,Books_Sub_1,Roberts and Sons,117.18,178.83,2026-03-12
+PROD_000941,Exclusive mobile Internet solution,Home & Garden,Home & Garden_Sub_5,Gonzalez-Olson,263.66,352.04,2026-04-24
+PROD_000942,Visionary mobile policy,Clothing,Clothing_Sub_3,Thomas Ltd,292.99,411.4,2026-04-01
+PROD_000943,Persistent regional success,Home & Garden,Home & Garden_Sub_4,Vaughn Group,411.7,5.74,2025-07-31
+PROD_000944,Integrated multi-state adapter,Beauty,Beauty_Sub_4,"Guzman, Horn and Moreno",141.8,19.62,2025-07-12
+PROD_000945,Right-sized incremental flexibility,Home & Garden,Home & Garden_Sub_5,Allison Inc,194.96,212.14,2025-12-28
+PROD_000946,Total demand-driven alliance,Books,Books_Sub_1,Brennan-Hudson,372.66,368.47,2026-03-29
+PROD_000947,Up-sized clear-thinking conglomeration,Clothing,Clothing_Sub_4,Hunt-Roberts,830.71,23.9,2026-04-10
+PROD_000948,Robust full-range ability,Sports,Sports_Sub_3,Gamble-Walker,452.43,7.12,2025-11-12
+PROD_000949,Persevering background functionalities,Books,Books_Sub_4,"Moore, Williams and Johnson",428.31,6.17,2026-06-25
+PROD_000950,Customizable high-level project,Beauty,Beauty_Sub_1,Golden-Day,930.72,491.89,2025-08-17
+PROD_000951,Down-sized 24/7 task-force,Clothing,Clothing_Sub_5,"Young, Pierce and Garrett",753.68,190.71,2025-07-06
+PROD_000952,Up-sized well-modulated moderator,Sports,Sports_Sub_3,Valencia-Scott,562.52,75.53,2026-05-11
+PROD_000953,Monitored mobile moratorium,Clothing,Clothing_Sub_1,Reese-Lopez,308.28,59.67,2026-03-29
+PROD_000954,Vision-oriented well-modulated Graphical User Interface,Beauty,Beauty_Sub_1,Hinton-Howell,232.99,430.44,2025-08-11
+PROD_000955,Self-enabling asynchronous superstructure,Electronics,Electronics_Sub_3,"Payne, Sanchez and Jones",368.09,323.31,2025-09-30
+PROD_000956,Enhanced national Graphic Interface,Books,Books_Sub_3,"Stevens, Robbins and Weaver",48.55,178.38,2026-03-01
+PROD_000957,Triple-buffered object-oriented open system,Clothing,Clothing_Sub_5,Gonzalez-Hernandez,970.93,408.71,2025-08-05
+PROD_000958,Realigned scalable neural-net,Clothing,Clothing_Sub_1,Dickson Inc,22.79,117.43,2025-10-17
+PROD_000959,Organized logistical middleware,Home & Garden,Home & Garden_Sub_1,Lewis LLC,176.81,472.39,2025-12-13
+PROD_000960,Operative modular utilization,Clothing,Clothing_Sub_2,Washington Inc,763.78,18.74,2026-01-19
+PROD_000961,Re-contextualized even-keeled support,Electronics,Electronics_Sub_1,Roberts-Houston,459.29,85.87,2025-08-13
+PROD_000962,Exclusive asymmetric capacity,Beauty,Beauty_Sub_1,Wright-Singleton,713.5,32.72,2026-05-12
+PROD_000963,Persistent local archive,Home & Garden,Home & Garden_Sub_5,Clark and Sons,162.33,153.31,2026-03-24
+PROD_000964,Compatible motivating intranet,Sports,Sports_Sub_1,Kemp-Matthews,641.44,218.68,2026-03-27
+PROD_000965,Reverse-engineered composite leverage,Electronics,Electronics_Sub_4,"Sherman, Ortiz and Arnold",492.28,412.91,2026-05-02
+PROD_000966,Sharable hybrid hardware,Clothing,Clothing_Sub_3,Edwards-Williams,498.89,33.43,2025-08-18
+PROD_000967,Expanded hybrid analyzer,Home & Garden,Home & Garden_Sub_2,Bruce-Welch,886.6,357.5,2025-11-08
+PROD_000968,Right-sized full-range emulation,Clothing,Clothing_Sub_4,"Savage, Davis and Gross",10.32,381.52,2025-11-06
+PROD_000969,User-centric radical neural-net,Beauty,Beauty_Sub_5,Chandler Inc,865.38,312.67,2025-09-02
+PROD_000970,Virtual local implementation,Home & Garden,Home & Garden_Sub_3,Rodriguez Group,437.14,457.72,2025-07-26
+PROD_000971,Phased radical open architecture,Clothing,Clothing_Sub_4,Floyd Inc,435.42,243.49,2026-01-08
+PROD_000972,Phased client-driven info-mediaries,Electronics,Electronics_Sub_5,Valentine PLC,330.19,310.49,2026-02-28
+PROD_000973,Open-source national productivity,Clothing,Clothing_Sub_1,Walsh Group,593.41,284.99,2026-01-07
+PROD_000974,Balanced next generation definition,Sports,Sports_Sub_1,Allison-Rivas,647.4,112.75,2025-09-23
+PROD_000975,Fully-configurable object-oriented portal,Electronics,Electronics_Sub_2,"Oneal, Love and Martinez",968.5,346.88,2026-01-11
+PROD_000976,Synergized reciprocal website,Electronics,Electronics_Sub_1,Allen Inc,859.46,418.25,2025-12-07
+PROD_000977,Optimized intermediate approach,Clothing,Clothing_Sub_3,Reed Inc,605.69,286.16,2025-11-19
+PROD_000978,Synergized transitional monitoring,Clothing,Clothing_Sub_4,Skinner LLC,985.2,13.03,2025-12-20
+PROD_000979,Intuitive dynamic encryption,Home & Garden,Home & Garden_Sub_1,Adams-Campbell,719.08,57.39,2025-10-08
+PROD_000980,Business-focused dynamic orchestration,Sports,Sports_Sub_5,Valenzuela-Mejia,401.95,230.12,2026-02-04
+PROD_000981,Progressive demand-driven superstructure,Electronics,Electronics_Sub_5,Ramos-Fisher,994.62,59.7,2025-12-16
+PROD_000982,Reverse-engineered scalable application,Beauty,Beauty_Sub_1,"Bell, Smith and Brewer",439.89,33.95,2026-03-05
+PROD_000983,Pre-emptive composite migration,Home & Garden,Home & Garden_Sub_2,Guerra-Smith,463.69,236.79,2026-01-01
+PROD_000984,Face-to-face contextually-based attitude,Clothing,Clothing_Sub_4,Gomez-Ortiz,808.52,15.59,2026-05-28
+PROD_000985,Fully-configurable secondary hub,Beauty,Beauty_Sub_1,Roberts-Meyer,351.4,217.41,2026-02-23
+PROD_000986,Streamlined secondary software,Beauty,Beauty_Sub_4,"Larsen, Miller and Roberts",674.63,136.83,2026-06-12
+PROD_000987,User-centric client-driven workforce,Beauty,Beauty_Sub_3,"White, Mendoza and Jones",99.94,356.15,2025-09-07
+PROD_000988,Mandatory coherent pricing structure,Clothing,Clothing_Sub_2,Zavala-Sanchez,751.29,24.1,2025-07-04
+PROD_000989,User-friendly real-time analyzer,Electronics,Electronics_Sub_1,Stephens and Sons,876.73,47.55,2025-09-11
+PROD_000990,Persevering maximized product,Sports,Sports_Sub_2,Price Inc,256.45,102.69,2025-09-08
+PROD_000991,Business-focused coherent policy,Electronics,Electronics_Sub_5,Chase-Liu,619.62,122.57,2026-06-29
+PROD_000992,Reverse-engineered human-resource methodology,Sports,Sports_Sub_1,Todd-Vaughn,276.61,83.95,2025-10-20
+PROD_000993,Quality-focused dynamic Graphical User Interface,Electronics,Electronics_Sub_4,Contreras-Martin,807.66,264.43,2025-07-27
+PROD_000994,Streamlined secondary analyzer,Clothing,Clothing_Sub_1,Cameron-Gonzales,437.31,460.66,2026-04-17
+PROD_000995,Configurable bottom-line toolset,Books,Books_Sub_2,Brown-Nelson,840.91,282.56,2025-08-02
+PROD_000996,Multi-lateral secondary open system,Home & Garden,Home & Garden_Sub_1,Weiss Ltd,461.88,256.98,2026-04-15
+PROD_000997,Persevering incremental core,Sports,Sports_Sub_5,Martin-Chase,286.78,441.08,2026-05-28
+PROD_000998,Implemented transitional extranet,Books,Books_Sub_5,Montes and Sons,368.74,252.91,2025-12-11
+PROD_000999,Front-line didactic pricing structure,Home & Garden,Home & Garden_Sub_3,Hernandez and Sons,710.03,404.49,2025-08-18

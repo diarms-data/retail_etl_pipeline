@@ -1,0 +1,6 @@
+pandas
+numpy
+faker
+pyyaml
+pyspark
+boto3
